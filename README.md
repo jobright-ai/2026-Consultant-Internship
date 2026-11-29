@@ -117,5 +117,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer 2027 Tax Consulting Intern - Canada](https://jobright.ai/jobs/info/6b033d064e3d6ecd7d5e4666?utm_campaign=1063&utm_source=git)** | Calgary, AB, Canada | On Site | Nov 22 |
 | ↳ | **[Summer 2027 Tax Consulting Intern - Canada](https://jobright.ai/jobs/info/6b033070c35a3d9ff8f48e5a?utm_campaign=1063&utm_source=git)** | Ottawa, ON, Canada | On Site | Nov 22 |
 | **[West Monroe](https://www.westmonroe.com)** | **[2027 Platforms & Technology Consulting Intern](https://jobright.ai/jobs/info/6a91a505360363009919388a?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Nov 22 |
-| ↳ | **[2027 Data & Analytics Consulting Intern](https://jobright.ai/jobs/info/6a91a5a39864261ccd29dfb5?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Nov 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
