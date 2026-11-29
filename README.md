@@ -58,7 +58,6 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Gridvanta PowerTech](gridvantapowertech.com)** | **[Technical Sales & Consulting Intern](https://jobright.ai/jobs/info/6b0c855bde8d0a95e27daa74?utm_campaign=1063&utm_source=git)** | Milwaukee, WI, United States | On Site | Nov 29 |
-| **[Focus Loom](https://www.linkedin.com/company/106102351)** | **[Consulting Analyst Intern](https://jobright.ai/jobs/info/6b0c83e52baa9fb07ea4ca25?utm_campaign=1063&utm_source=git)** | United States | Remote | Nov 29 |
 | **[Sargent & Lundy](http://www.sargentlundy.com)** | **[Energy Consulting Intern (Summer 2027) - Mechanical Section](https://jobright.ai/jobs/info/6a99f07e90a313642c653a92?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | On Site | Nov 29 |
 | **[IBM](http://www.ibm.com)** | **[Delivery Consultant Intern - Entry Level Sales Program 2027](https://jobright.ai/jobs/info/6a9e289075edfa11b47106a5?utm_campaign=1063&utm_source=git)** | Research Triangle Park, NC, United States | Hybrid | Nov 29 |
 | **[Sargent & Lundy](http://www.sargentlundy.com)** | **[Energy Consulting Intern (Summer 2027) - Electrical Section](https://jobright.ai/jobs/info/6a99f079551435518ebf2213?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | On Site | Nov 29 |
