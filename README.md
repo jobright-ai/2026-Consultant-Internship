@@ -57,10 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Plante Moran](http://www.plantemoran.com)** | **[2027 Digital Transformation Services Consulting Intern](https://jobright.ai/jobs/info/6a9611069fcec544237312d7?utm_campaign=1063&utm_source=git)** | Columbus, OH, United States | On Site | Nov 29 |
 | **[Kestrel Yard](https://www.linkedin.com/company/90858281)** | **[Technical Sales & Consulting Intern](https://jobright.ai/jobs/info/6b0af74e62c6023db30250fc?utm_campaign=1063&utm_source=git)** | Appleton, WI, United States | On Site | Nov 28 |
 | **[Cornerstone Advisors](http://crnrstone.com/)** | **[2027 Consultant Intern  (19514)](https://jobright.ai/jobs/info/6aff7d76c1c02a9acd80cc61?utm_campaign=1063&utm_source=git)** | Scottsdale, AZ, United States | On Site | Nov 28 |
-| **[Paylocity](http://www.paylocity.com)** | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b089edf58da992a6cc0ce61?utm_campaign=1063&utm_source=git)** | Rochester, NY, United States | On Site | Nov 28 |
-| ↳ | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b089ecbaa59d5ea1da51fa0?utm_campaign=1063&utm_source=git)** | Schaumburg, IL, United States | On Site | Nov 28 |
+| **[Paylocity](http://www.paylocity.com)** | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b089ecbaa59d5ea1da51fa0?utm_campaign=1063&utm_source=git)** | Schaumburg, IL, United States | On Site | Nov 28 |
+| ↳ | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b089edf58da992a6cc0ce61?utm_campaign=1063&utm_source=git)** | Rochester, NY, United States | On Site | Nov 28 |
 | **[Cisco](http://www.cisco.com)** | **[Consulting Engineer I (Intern) - United States](https://jobright.ai/jobs/info/6a99d5978a8b765bc55f5c88?utm_campaign=1063&utm_source=git)** | Research Triangle Park, NC, United States | On Site | Nov 28 |
 | **[GALLO](http://www.gallocareers.com)** | **[MBA IT Internship 2027](https://jobright.ai/jobs/info/6af549f4cbd2ee75d1560831?utm_campaign=1063&utm_source=git)** | Modesto, CA, United States | Hybrid | Nov 28 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Finance and Accounting Advisory Services Consulting Internship](https://jobright.ai/jobs/info/6a98714ddef18223c854f7d1?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Nov 28 |
@@ -78,8 +79,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Dairy Sales, Genetics and Consulting Intern: Eastern USA](https://jobright.ai/jobs/info/6ae31f05eab1f967309721fd?utm_campaign=1063&utm_source=git)** | DeForest, WI, United States | On Site | Nov 26 |
 | **[Vertiv](https://www.Vertiv.com)** | **[Global Services Intern (Summer 2027)](https://jobright.ai/jobs/info/6a96ea52d13b4819f39ddb75?utm_campaign=1063&utm_source=git)** | Westerville, OH, United States | On Site | Nov 26 |
 | **[Sterling Bridge](https://www.linkedin.com/company/108601841)** | **[Technical Sales & Consulting Intern](https://jobright.ai/jobs/info/6b0808170bd5d5fe945f325a?utm_campaign=1063&utm_source=git)** | Appleton, WI, United States | On Site | Nov 26 |
-| **[Plante Moran](http://www.plantemoran.com)** | **[2027 Digital Transformation Services Consulting Intern](https://jobright.ai/jobs/info/6a9611069fcec544237312d7?utm_campaign=1063&utm_source=git)** | Columbus, OH, United States | On Site | Nov 26 |
-| ↳ | **[2027 Business Analytics Consulting Intern](https://jobright.ai/jobs/info/6a9704f8d13b4819f39de872?utm_campaign=1063&utm_source=git)** | Denver, Colorado, United States | On Site | Nov 26 |
+| **[Plante Moran](http://www.plantemoran.com)** | **[2027 Business Analytics Consulting Intern](https://jobright.ai/jobs/info/6a9704f8d13b4819f39de872?utm_campaign=1063&utm_source=git)** | Denver, Colorado, United States | On Site | Nov 26 |
 | **[ENGIE North America Inc.](http://www.engie-na.com/)** | **[Energy Market Intern (Renewables & Flexible Power)](https://jobright.ai/jobs/info/6b0790a01c953ffe4a37d912?utm_campaign=1063&utm_source=git)** | Houston, TX, United States | Hybrid | Nov 25 |
 | ↳ | **[Energy Market Intern (Renewables & Flexible Power)](https://jobright.ai/jobs/info/6b07905dbdbb485d4ec68846?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Nov 25 |
 | **[Marsh People Solutions](http://www.mercer.com)** | **[Marsh Risk Early Career Internship Program - Strategic Risk Consulting Intern, Summer 2027 – Toronto](https://jobright.ai/jobs/info/6b076c6808b131a5c657a77a?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Nov 25 |
@@ -115,5 +115,4 @@ For a complete list, click the following sortable link below:
 | **[United Airlines](https://www.united.com)** | **[Intern - Airport Operations, Houston (Summer 2027)](https://jobright.ai/jobs/info/6b0476d321f0a1e0c849b37c?utm_campaign=1063&utm_source=git)** | Houston, TX, United States | On Site | Nov 23 |
 | **[Ryan](http://ryan.com)** | **[Summer 2027 Tax Consulting Intern - Canada](https://jobright.ai/jobs/info/6b033d0b5cc15ec1b42bfdea?utm_campaign=1063&utm_source=git)** | Montreal, QC, Canada | On Site | Nov 22 |
 | ↳ | **[Summer 2027 Tax Consulting Intern - Canada](https://jobright.ai/jobs/info/6b033d064e3d6ecd7d5e4666?utm_campaign=1063&utm_source=git)** | Calgary, AB, Canada | On Site | Nov 22 |
-| ↳ | **[Summer 2027 Tax Consulting Intern - Canada](https://jobright.ai/jobs/info/6b033070c35a3d9ff8f48e5a?utm_campaign=1063&utm_source=git)** | Ottawa, ON, Canada | On Site | Nov 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
