@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Sargent & Lundy](http://www.sargentlundy.com)** | **[Energy Consulting Intern (Summer 2027) - Mechanical Section](https://jobright.ai/jobs/info/6a99f07e90a313642c653a92?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | On Site | Nov 29 |
 | **[IBM](http://www.ibm.com)** | **[Delivery Consultant Intern - Entry Level Sales Program 2027](https://jobright.ai/jobs/info/6a9e289075edfa11b47106a5?utm_campaign=1063&utm_source=git)** | Research Triangle Park, NC, United States | Hybrid | Nov 29 |
 | **[Sargent & Lundy](http://www.sargentlundy.com)** | **[Energy Consulting Intern (Summer 2027) - Electrical Section](https://jobright.ai/jobs/info/6a99f079551435518ebf2213?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | On Site | Nov 29 |
 | **[Cisco](http://www.cisco.com)** | **[Consulting Engineer I (Intern) - United States](https://jobright.ai/jobs/info/6a99d5978a8b765bc55f5c88?utm_campaign=1063&utm_source=git)** | Research Triangle Park, NC, United States | On Site | Nov 29 |
@@ -66,8 +67,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[2027 Finance and Accounting Advisory Services Consulting Internship](https://jobright.ai/jobs/info/6a98714ddef18223c854f7d1?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Nov 29 |
 | ↳ | **[2027 Digital Transformation Services Consulting Intern](https://jobright.ai/jobs/info/6a9611069fcec544237312d7?utm_campaign=1063&utm_source=git)** | Columbus, OH, United States | On Site | Nov 29 |
 | **[Cornerstone Advisors](http://crnrstone.com/)** | **[2027 Consultant Intern  (19514)](https://jobright.ai/jobs/info/6aff7d76c1c02a9acd80cc61?utm_campaign=1063&utm_source=git)** | Scottsdale, AZ, United States | On Site | Nov 28 |
-| **[Paylocity](http://www.paylocity.com)** | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b089ecbaa59d5ea1da51fa0?utm_campaign=1063&utm_source=git)** | Schaumburg, IL, United States | On Site | Nov 28 |
-| ↳ | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b089edf58da992a6cc0ce61?utm_campaign=1063&utm_source=git)** | Rochester, NY, United States | On Site | Nov 28 |
+| **[Paylocity](http://www.paylocity.com)** | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b089edf58da992a6cc0ce61?utm_campaign=1063&utm_source=git)** | Rochester, NY, United States | On Site | Nov 28 |
+| ↳ | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b089ecbaa59d5ea1da51fa0?utm_campaign=1063&utm_source=git)** | Schaumburg, IL, United States | On Site | Nov 28 |
 | **[GALLO](http://www.gallocareers.com)** | **[MBA IT Internship 2027](https://jobright.ai/jobs/info/6af549f4cbd2ee75d1560831?utm_campaign=1063&utm_source=git)** | Modesto, CA, United States | Hybrid | Nov 28 |
 | **[Amazon](https://amazon.com)** | **[Associate Delivery Consultant Intern – AIML, AWS Professional Services](https://jobright.ai/jobs/info/6b09c78e0dcf7f64923b532a?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 27 |
 | **[BNP Paribas](https://group.bnpparibas)** | **[2027 - Summer Assistant Vice President Internship - Corporate Functions, Strategy & Transformation (Internal Consulting)](https://jobright.ai/jobs/info/6a6014b5193b51130967c56f?utm_campaign=1063&utm_source=git)** | New York, NY, United States | On Site | Nov 27 |
