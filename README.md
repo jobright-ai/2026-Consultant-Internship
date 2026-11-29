@@ -57,14 +57,17 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Plante Moran](http://www.plantemoran.com)** | **[2027 Digital Transformation Services Consulting Intern](https://jobright.ai/jobs/info/6a9611069fcec544237312d7?utm_campaign=1063&utm_source=git)** | Columbus, OH, United States | On Site | Nov 29 |
+| **[Axle Logistics](https://axlelogistics.com)** | **[Logistics Consultant Sales Intern (Summer)](https://jobright.ai/jobs/info/6b0c002735efce80a22a3b91?utm_campaign=1063&utm_source=git)** | Knoxville, TN, United States | On Site | Nov 29 |
+| **[Plante Moran](http://www.plantemoran.com)** | **[2028 National Tax Office - Federal Tax Consulting Intern](https://jobright.ai/jobs/info/6a9b1ec02cdc5958f53eaeb0?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Nov 29 |
+| ↳ | **[2028 National Tax Office - M&A Tax Consulting Intern](https://jobright.ai/jobs/info/6a9b1ed49c24314c35f97d99?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | On Site | Nov 29 |
+| ↳ | **[2027 Finance and Accounting Advisory Services Consulting Internship](https://jobright.ai/jobs/info/6a98714ddef18223c854f7d1?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Nov 29 |
+| ↳ | **[2027 Digital Transformation Services Consulting Intern](https://jobright.ai/jobs/info/6a9611069fcec544237312d7?utm_campaign=1063&utm_source=git)** | Columbus, OH, United States | On Site | Nov 29 |
 | **[Kestrel Yard](https://www.linkedin.com/company/90858281)** | **[Technical Sales & Consulting Intern](https://jobright.ai/jobs/info/6b0af74e62c6023db30250fc?utm_campaign=1063&utm_source=git)** | Appleton, WI, United States | On Site | Nov 28 |
 | **[Cornerstone Advisors](http://crnrstone.com/)** | **[2027 Consultant Intern  (19514)](https://jobright.ai/jobs/info/6aff7d76c1c02a9acd80cc61?utm_campaign=1063&utm_source=git)** | Scottsdale, AZ, United States | On Site | Nov 28 |
 | **[Paylocity](http://www.paylocity.com)** | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b089ecbaa59d5ea1da51fa0?utm_campaign=1063&utm_source=git)** | Schaumburg, IL, United States | On Site | Nov 28 |
 | ↳ | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b089edf58da992a6cc0ce61?utm_campaign=1063&utm_source=git)** | Rochester, NY, United States | On Site | Nov 28 |
 | **[Cisco](http://www.cisco.com)** | **[Consulting Engineer I (Intern) - United States](https://jobright.ai/jobs/info/6a99d5978a8b765bc55f5c88?utm_campaign=1063&utm_source=git)** | Research Triangle Park, NC, United States | On Site | Nov 28 |
 | **[GALLO](http://www.gallocareers.com)** | **[MBA IT Internship 2027](https://jobright.ai/jobs/info/6af549f4cbd2ee75d1560831?utm_campaign=1063&utm_source=git)** | Modesto, CA, United States | Hybrid | Nov 28 |
-| **[Plante Moran](http://www.plantemoran.com)** | **[2027 Finance and Accounting Advisory Services Consulting Internship](https://jobright.ai/jobs/info/6a98714ddef18223c854f7d1?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Nov 28 |
 | **[Amazon](https://amazon.com)** | **[Associate Delivery Consultant Intern – AIML, AWS Professional Services](https://jobright.ai/jobs/info/6b09c78e0dcf7f64923b532a?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 27 |
 | **[BNP Paribas](https://group.bnpparibas)** | **[2027 - Summer Assistant Vice President Internship - Corporate Functions, Strategy & Transformation (Internal Consulting)](https://jobright.ai/jobs/info/6a6014b5193b51130967c56f?utm_campaign=1063&utm_source=git)** | New York, NY, United States | On Site | Nov 27 |
 | **[IBM](http://www.ibm.com)** | **[AI-First Transformation – Strategy Consultant Intern](https://jobright.ai/jobs/info/6ab41311d2f5fbd604be1658?utm_campaign=1063&utm_source=git)** | New York, NY, United States | Hybrid | Nov 27 |
@@ -113,6 +116,4 @@ For a complete list, click the following sortable link below:
 | **[West Monroe](https://www.westmonroe.com)** | **[2027 Organization, People & Change Consulting Intern](https://jobright.ai/jobs/info/6a91abd0c12c90443efc74de?utm_campaign=1063&utm_source=git)** | Dallas, TX, United States | Hybrid | Nov 23 |
 | ↳ | **[2027 Organization, People & Change Consulting Intern](https://jobright.ai/jobs/info/6a91bdc0d18f756748279e43?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Nov 23 |
 | **[United Airlines](https://www.united.com)** | **[Intern - Airport Operations, Houston (Summer 2027)](https://jobright.ai/jobs/info/6b0476d321f0a1e0c849b37c?utm_campaign=1063&utm_source=git)** | Houston, TX, United States | On Site | Nov 23 |
-| **[Ryan](http://ryan.com)** | **[Summer 2027 Tax Consulting Intern - Canada](https://jobright.ai/jobs/info/6b033d0b5cc15ec1b42bfdea?utm_campaign=1063&utm_source=git)** | Montreal, QC, Canada | On Site | Nov 22 |
-| ↳ | **[Summer 2027 Tax Consulting Intern - Canada](https://jobright.ai/jobs/info/6b033d064e3d6ecd7d5e4666?utm_campaign=1063&utm_source=git)** | Calgary, AB, Canada | On Site | Nov 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
