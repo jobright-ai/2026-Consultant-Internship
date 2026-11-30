@@ -113,5 +113,4 @@ For a complete list, click the following sortable link below:
 | **[Health Advances](http://www.healthadvances.com)** | **[MBA Intern (Summer 2027)](https://jobright.ai/jobs/info/6b04d94e7fd2e33bde097de6?utm_campaign=1063&utm_source=git)** | Newton, MA, United States | On Site | Nov 23 |
 | **[Docusign](http://www.docusign.com)** | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd2560a56e5406e57bfeef?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 23 |
 | **[Health Advances](http://www.healthadvances.com)** | **[MBA Intern (Summer 2027)](https://jobright.ai/jobs/info/6b04cc3a7bec27df08f94914?utm_campaign=1063&utm_source=git)** | Weston, MA, United States | On Site | Nov 23 |
-| **[GM Financial](https://www.gmfinancial.com/)** | **[Intern - Process Excellence](https://jobright.ai/jobs/info/6aac3f2395c707f49dff05f2?utm_campaign=1063&utm_source=git)** | Fort Worth, TX, United States | Hybrid | Nov 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
