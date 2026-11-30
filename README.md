@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Sargent & Lundy](http://www.sargentlundy.com)** | **[Grid Interconnection Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6a99c8a190a313642c652c0c?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | On Site | Nov 30 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2028 National Tax Office - M&A Tax Consulting Intern](https://jobright.ai/jobs/info/6a9b1ed49c24314c35f97d99?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | On Site | Nov 30 |
 | **[ByteDance](http://bytedance.com)** | **[Mobility Operation Analyst Project Intern (HROP) - 2026 Start](https://jobright.ai/jobs/info/6ac29dd98ff3fb9b3bc80060?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | On Site | Nov 29 |
 | **[Gridvanta PowerTech](gridvantapowertech.com)** | **[Technical Sales & Consulting Intern](https://jobright.ai/jobs/info/6b0c855bde8d0a95e27daa74?utm_campaign=1063&utm_source=git)** | Milwaukee, WI, United States | On Site | Nov 29 |
@@ -70,8 +71,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[2027 Finance and Accounting Advisory Services Consulting Internship](https://jobright.ai/jobs/info/6a98714ddef18223c854f7d1?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Nov 29 |
 | ↳ | **[2027 Digital Transformation Services Consulting Intern](https://jobright.ai/jobs/info/6a9611069fcec544237312d7?utm_campaign=1063&utm_source=git)** | Columbus, OH, United States | On Site | Nov 29 |
 | **[Cornerstone Advisors](http://crnrstone.com/)** | **[2027 Consultant Intern  (19514)](https://jobright.ai/jobs/info/6aff7d76c1c02a9acd80cc61?utm_campaign=1063&utm_source=git)** | Scottsdale, AZ, United States | On Site | Nov 28 |
-| **[Paylocity](http://www.paylocity.com)** | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b089edf58da992a6cc0ce61?utm_campaign=1063&utm_source=git)** | Rochester, NY, United States | On Site | Nov 28 |
-| ↳ | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b089ecbaa59d5ea1da51fa0?utm_campaign=1063&utm_source=git)** | Schaumburg, IL, United States | On Site | Nov 28 |
+| **[Paylocity](http://www.paylocity.com)** | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b089ecbaa59d5ea1da51fa0?utm_campaign=1063&utm_source=git)** | Schaumburg, IL, United States | On Site | Nov 28 |
+| ↳ | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b089edf58da992a6cc0ce61?utm_campaign=1063&utm_source=git)** | Rochester, NY, United States | On Site | Nov 28 |
 | **[GALLO](http://www.gallocareers.com)** | **[MBA IT Internship 2027](https://jobright.ai/jobs/info/6af549f4cbd2ee75d1560831?utm_campaign=1063&utm_source=git)** | Modesto, CA, United States | Hybrid | Nov 28 |
 | **[Amazon](https://amazon.com)** | **[Associate Delivery Consultant Intern – AIML, AWS Professional Services](https://jobright.ai/jobs/info/6b09c78e0dcf7f64923b532a?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 27 |
 | **[BNP Paribas](https://group.bnpparibas)** | **[2027 - Summer Assistant Vice President Internship - Corporate Functions, Strategy & Transformation (Internal Consulting)](https://jobright.ai/jobs/info/6a6014b5193b51130967c56f?utm_campaign=1063&utm_source=git)** | New York, NY, United States | On Site | Nov 27 |
@@ -111,6 +112,4 @@ For a complete list, click the following sortable link below:
 | **[CapTech](http://www.captechconsulting.com)** | **[Consulting Internship: UX/Product Design (Summer 2027)](https://jobright.ai/jobs/info/6aff4219aea17e3f50eaf0e7?utm_campaign=1063&utm_source=git)** | Richmond, VA, United States | On Site | Nov 24 |
 | **[Elmington](http://elmingtoncapital.com)** | **[Leasing Consultant Intern](https://jobright.ai/jobs/info/6b06166a460ce5352ae3e201?utm_campaign=1063&utm_source=git)** | Nashville, TN, United States | On Site | Nov 23 |
 | **[Health Advances](http://www.healthadvances.com)** | **[MBA Intern (Summer 2027)](https://jobright.ai/jobs/info/6b04d94e7fd2e33bde097de6?utm_campaign=1063&utm_source=git)** | Newton, MA, United States | On Site | Nov 23 |
-| **[Docusign](http://www.docusign.com)** | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd2560a56e5406e57bfeef?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 23 |
-| **[Health Advances](http://www.healthadvances.com)** | **[MBA Intern (Summer 2027)](https://jobright.ai/jobs/info/6b04cc3a7bec27df08f94914?utm_campaign=1063&utm_source=git)** | Weston, MA, United States | On Site | Nov 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
