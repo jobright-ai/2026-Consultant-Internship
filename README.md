@@ -117,5 +117,4 @@ For a complete list, click the following sortable link below:
 | **[Keystone](https://www.keystone.com/)** | **[2027 Summer Interns - Associates and Consultants](https://jobright.ai/jobs/info/6b04760dc8533c23e3c3607d?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Nov 23 |
 | **[Playfly Sports](https://www.playfly.com/)** | **[Consulting & Analytics Intern](https://jobright.ai/jobs/info/6b0449a421f0a1e0c8499b12?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | Hybrid | Nov 23 |
 | ↳ | **[Sports Consulting Intern](https://jobright.ai/jobs/info/6b044bf6a72582cade08c450?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | On Site | Nov 23 |
-| **[West Monroe](https://www.westmonroe.com)** | **[2027 Organization, People & Change Consulting Intern](https://jobright.ai/jobs/info/6a91abd0c12c90443efc74de?utm_campaign=1063&utm_source=git)** | Dallas, TX, United States | Hybrid | Nov 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
