@@ -119,5 +119,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Sports Consulting Intern](https://jobright.ai/jobs/info/6b044bf6a72582cade08c450?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | On Site | Nov 23 |
 | **[West Monroe](https://www.westmonroe.com)** | **[2027 Organization, People & Change Consulting Intern](https://jobright.ai/jobs/info/6a91abd0c12c90443efc74de?utm_campaign=1063&utm_source=git)** | Dallas, TX, United States | Hybrid | Nov 23 |
 | ↳ | **[2027 Organization, People & Change Consulting Intern](https://jobright.ai/jobs/info/6a91bdc0d18f756748279e43?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Nov 23 |
-| **[United Airlines](https://www.united.com)** | **[Intern - Airport Operations, Houston (Summer 2027)](https://jobright.ai/jobs/info/6b0476d321f0a1e0c849b37c?utm_campaign=1063&utm_source=git)** | Houston, TX, United States | On Site | Nov 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
