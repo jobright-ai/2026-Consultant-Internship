@@ -61,9 +61,9 @@ For a complete list, click the following sortable link below:
 | ↳ | **[2028 National Tax Office - Federal Tax Consulting Intern](https://jobright.ai/jobs/info/6a9b1ec02cdc5958f53eaeb0?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Dec 01 |
 | **[Docusign](http://www.docusign.com)** | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0e2def7e6652edfa949794?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Remote | Nov 30 |
 | ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd1e63e7a1d93332110186?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
-| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd2560a56e5406e57bfeef?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
-| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0e132e2899ca384738cc2d?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
 | ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0502ec7fd2e33bde0988c3?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Remote | Nov 30 |
+| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0e132e2899ca384738cc2d?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
+| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd2560a56e5406e57bfeef?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
 | **[Hakkōda, an IBM Company](https://hakkoda.io)** | **[Business Transformation Consultant Intern - Data Services 2027](https://jobright.ai/jobs/info/6b0e39ff4029c9324c3de503?utm_campaign=1063&utm_source=git)** | Dallas, TX, United States | On Site | Nov 30 |
 | **[Visa](https://www.visa.com)** | **[Consulting & Analytics, MBA Intern - Summer 2027](https://jobright.ai/jobs/info/6b0e75888da39f9dd1b91cca?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | On Site | Nov 30 |
 | ↳ | **[Consulting & Analytics, MBA Intern - Summer 2027](https://jobright.ai/jobs/info/6b0e62d57e6652edfa94a4f0?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | Hybrid | Nov 30 |
