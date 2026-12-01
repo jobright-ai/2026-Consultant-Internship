@@ -58,11 +58,12 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Docusign](http://www.docusign.com)** | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0e2def7e6652edfa949794?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Remote | Nov 30 |
+| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd2560a56e5406e57bfeef?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
+| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0502ec7fd2e33bde0988c3?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Remote | Nov 30 |
 | ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd1e63e7a1d93332110186?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
 | ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0e132e2899ca384738cc2d?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
-| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0502ec7fd2e33bde0988c3?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Remote | Nov 30 |
-| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd2560a56e5406e57bfeef?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
 | **[Crowe](https://www.crowe.com)** | **[Performance Improvement Intern](https://jobright.ai/jobs/info/6b0de93a621caf01dbd9fcab?utm_campaign=1063&utm_source=git)** | Nashville, TN, United States | On Site | Nov 30 |
+| **[Hakkōda, an IBM Company](https://hakkoda.io)** | **[Business Transformation Consultant Intern - Data Services 2027](https://jobright.ai/jobs/info/6b0e39ff4029c9324c3de503?utm_campaign=1063&utm_source=git)** | Dallas, TX, United States | On Site | Nov 30 |
 | **[IBM](http://www.ibm.com)** | **[Business Transformation Consultant Intern - Data Services 2027](https://jobright.ai/jobs/info/6b0dfe70c5b0bc48262409e2?utm_campaign=1063&utm_source=git)** | Dallas, TX, United States | On Site | Nov 30 |
 | **[ECG Management Consultants](http://www.ecgmc.com)** | **[Healthcare Consulting Internship, Advanced-Degree Students, Class of 2028](https://jobright.ai/jobs/info/6b05b4fdd43f730eab59537e?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | Hybrid | Nov 30 |
 | **[IBM](http://www.ibm.com)** | **[Delivery Consultant Intern - Entry Level Sales Program 2027](https://jobright.ai/jobs/info/6a9e289075edfa11b47106a5?utm_campaign=1063&utm_source=git)** | Research Triangle Park, NC, United States | Hybrid | Nov 30 |
@@ -71,7 +72,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[2028 National Tax Office - Federal Tax Consulting Intern](https://jobright.ai/jobs/info/6a9b1ec02cdc5958f53eaeb0?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Nov 30 |
 | **[ByteDance](http://bytedance.com)** | **[Mobility Operation Analyst Project Intern (HROP) - 2026 Start](https://jobright.ai/jobs/info/6ac29dd98ff3fb9b3bc80060?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | On Site | Nov 29 |
 | **[Protiviti](http://www.protiviti.com)** | **[Charlotte Technology Consulting Intern - 2027](https://jobright.ai/jobs/info/6b0dd746621caf01dbd9ee40?utm_campaign=1063&utm_source=git)** | Charlotte, North Carolina, United States | Hybrid | Nov 29 |
-| **[Gridvanta PowerTech](gridvantapowertech.com)** | **[Technical Sales & Consulting Intern](https://jobright.ai/jobs/info/6b0c855bde8d0a95e27daa74?utm_campaign=1063&utm_source=git)** | Milwaukee, WI, United States | On Site | Nov 29 |
 | **[Sargent & Lundy](http://www.sargentlundy.com)** | **[Energy Consulting Intern (Summer 2027) - Mechanical Section](https://jobright.ai/jobs/info/6a99f07e90a313642c653a92?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | On Site | Nov 29 |
 | **[IBM](http://www.ibm.com)** | **[Intern Consultant Oracle Cloud 2027](https://jobright.ai/jobs/info/6af077639f8e479a8bd0042b?utm_campaign=1063&utm_source=git)** | Dallas, TX, United States | On Site | Nov 29 |
 | **[Sargent & Lundy](http://www.sargentlundy.com)** | **[Energy Consulting Intern (Summer 2027) - Electrical Section](https://jobright.ai/jobs/info/6a99f079551435518ebf2213?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | On Site | Nov 29 |
