@@ -58,10 +58,10 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Docusign](http://www.docusign.com)** | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0e2def7e6652edfa949794?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Remote | Nov 30 |
-| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd2560a56e5406e57bfeef?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
-| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0502ec7fd2e33bde0988c3?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Remote | Nov 30 |
 | ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd1e63e7a1d93332110186?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
+| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0502ec7fd2e33bde0988c3?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Remote | Nov 30 |
 | ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0e132e2899ca384738cc2d?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
+| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd2560a56e5406e57bfeef?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
 | **[Crowe](https://www.crowe.com)** | **[Performance Improvement Intern](https://jobright.ai/jobs/info/6b0de93a621caf01dbd9fcab?utm_campaign=1063&utm_source=git)** | Nashville, TN, United States | On Site | Nov 30 |
 | **[Hakkōda, an IBM Company](https://hakkoda.io)** | **[Business Transformation Consultant Intern - Data Services 2027](https://jobright.ai/jobs/info/6b0e39ff4029c9324c3de503?utm_campaign=1063&utm_source=git)** | Dallas, TX, United States | On Site | Nov 30 |
 | **[IBM](http://www.ibm.com)** | **[Business Transformation Consultant Intern - Data Services 2027](https://jobright.ai/jobs/info/6b0dfe70c5b0bc48262409e2?utm_campaign=1063&utm_source=git)** | Dallas, TX, United States | On Site | Nov 30 |
