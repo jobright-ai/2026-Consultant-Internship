@@ -57,15 +57,16 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Visa](https://www.visa.com)** | **[Consulting & Analytics, MBA Intern - Summer 2027](https://jobright.ai/jobs/info/6b0e75888da39f9dd1b91cca?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 01 |
-| ↳ | **[Consulting & Analytics, MBA Intern - Summer 2027](https://jobright.ai/jobs/info/6b0e62d57e6652edfa94a4f0?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 01 |
+| **[Celonis](https://www.celonis.com)** | **[Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern](https://jobright.ai/jobs/info/6af2dfd710c7aed7786160f8?utm_campaign=1063&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 01 |
+| **[Visa](https://www.visa.com)** | **[Consulting & Analytics, MBA Intern - Summer 2027](https://jobright.ai/jobs/info/6b0e62d57e6652edfa94a4f0?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 01 |
+| ↳ | **[Consulting & Analytics, MBA Intern - Summer 2027](https://jobright.ai/jobs/info/6b0e75888da39f9dd1b91cca?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 01 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2028 National Tax Office - M&A Tax Consulting Intern](https://jobright.ai/jobs/info/6a9b1ed49c24314c35f97d99?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | On Site | Dec 01 |
 | ↳ | **[2028 National Tax Office - Federal Tax Consulting Intern](https://jobright.ai/jobs/info/6a9b1ec02cdc5958f53eaeb0?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Dec 01 |
 | **[Docusign](http://www.docusign.com)** | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0e2def7e6652edfa949794?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Remote | Nov 30 |
-| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0e132e2899ca384738cc2d?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
 | ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0502ec7fd2e33bde0988c3?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Remote | Nov 30 |
-| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd2560a56e5406e57bfeef?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
 | ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd1e63e7a1d93332110186?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
+| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0e132e2899ca384738cc2d?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
+| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd2560a56e5406e57bfeef?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
 | **[Hakkōda, an IBM Company](https://hakkoda.io)** | **[Business Transformation Consultant Intern - Data Services 2027](https://jobright.ai/jobs/info/6b0e39ff4029c9324c3de503?utm_campaign=1063&utm_source=git)** | Dallas, TX, United States | On Site | Nov 30 |
 | **[Crowe](https://www.crowe.com)** | **[Performance Improvement Intern](https://jobright.ai/jobs/info/6b0ee4cdbfbd3c7230fb419b?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | On Site | Nov 30 |
 | **[CVS Health](https://www.cvshealth.com/)** | **[Analytics Consulting Services Corporate Internship – Summer 2027 (Undergraduate)](https://jobright.ai/jobs/info/6b0edc9b7e6652edfa94c4fd?utm_campaign=1063&utm_source=git)** | Northbrook, IL, United States | Hybrid | Nov 30 |
@@ -82,8 +83,7 @@ For a complete list, click the following sortable link below:
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Finance and Accounting Advisory Services Consulting Internship](https://jobright.ai/jobs/info/6a98714ddef18223c854f7d1?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Nov 29 |
 | ↳ | **[2027 Digital Transformation Services Consulting Intern](https://jobright.ai/jobs/info/6a9611069fcec544237312d7?utm_campaign=1063&utm_source=git)** | Columbus, OH, United States | On Site | Nov 29 |
 | **[Cornerstone Advisors](http://crnrstone.com/)** | **[2027 Consultant Intern  (19514)](https://jobright.ai/jobs/info/6aff7d76c1c02a9acd80cc61?utm_campaign=1063&utm_source=git)** | Scottsdale, AZ, United States | On Site | Nov 28 |
-| **[Paylocity](http://www.paylocity.com)** | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b089edf58da992a6cc0ce61?utm_campaign=1063&utm_source=git)** | Rochester, NY, United States | On Site | Nov 28 |
-| ↳ | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b089ecbaa59d5ea1da51fa0?utm_campaign=1063&utm_source=git)** | Schaumburg, IL, United States | On Site | Nov 28 |
+| **[Paylocity](http://www.paylocity.com)** | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6aee1dbb5c81f621d3111da6?utm_campaign=1063&utm_source=git)** | Rochester, NY, United States | On Site | Nov 28 |
 | **[GALLO](http://www.gallocareers.com)** | **[MBA IT Internship 2027](https://jobright.ai/jobs/info/6af549f4cbd2ee75d1560831?utm_campaign=1063&utm_source=git)** | Modesto, CA, United States | Hybrid | Nov 28 |
 | **[Amazon](https://amazon.com)** | **[Associate Delivery Consultant Intern – AIML, AWS Professional Services](https://jobright.ai/jobs/info/6b09c78e0dcf7f64923b532a?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 27 |
 | **[BNP Paribas](https://group.bnpparibas)** | **[2027 - Summer Assistant Vice President Internship - Corporate Functions, Strategy & Transformation (Internal Consulting)](https://jobright.ai/jobs/info/6a6014b5193b51130967c56f?utm_campaign=1063&utm_source=git)** | New York, NY, United States | On Site | Nov 27 |
