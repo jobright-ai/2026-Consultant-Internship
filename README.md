@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Abandoned and Unclaimed Property Consulting](https://jobright.ai/jobs/info/6b11ca261ea92104b5f85a92?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 03 |
+| **[M3 Insurance](http://www.m3ins.com)** | **[2027 Ethica Pharmacy Consulting Internship](https://jobright.ai/jobs/info/6b11c8f5ffcc4a68edc52640?utm_campaign=1063&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 03 |
 | **[Capco](http://www.capco.com)** | **[Capco Summer Internship Program - Sales - CHI 2027](https://jobright.ai/jobs/info/6b11b2883a8d78505c9be668?utm_campaign=1063&utm_source=git)** | Chicago, Illinois, United States | On Site | Dec 03 |
 | **[DriveWealth](https://drivewealth.com)** | **[AI Consulting Associate Program (AI CAP) People Analytics Intern, Summer 2027](https://jobright.ai/jobs/info/6afdc3950324c008a17e0c61?utm_campaign=1063&utm_source=git)** | Chicago, Illinois, United States | Hybrid | Dec 03 |
 | **[KKR](http://www.kkr.com)** | **[Human Capital Strategy Consultant](https://jobright.ai/jobs/info/6b11a4283e3468f6f3db8fb0?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 03 |
