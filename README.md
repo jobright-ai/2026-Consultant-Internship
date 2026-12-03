@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Klick](https://www.klick.com)** | **[Consulting Analyst, Summer 2027](https://jobright.ai/jobs/info/6b11e45b59467c9f3c097573?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 03 |
 | **[KPMG Canada](https://kpmg.com/ca/en.html)** | **[Montréal Consultant, Internship (Summer '27)](https://jobright.ai/jobs/info/6b11de69085aa0770a930269?utm_campaign=1063&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 03 |
 | **[Dick Broadcasting Company, Inc.](https://dickbroadcasting.com/)** | **[Internship - Marketing Consultant](https://jobright.ai/jobs/info/6a212374902d19201c7b657c?utm_campaign=1063&utm_source=git)** | Greensboro,NC,US | On Site | Dec 03 |
 | ↳ | **[Internship - Marketing Consultant](https://jobright.ai/jobs/info/6a52e54f9fbdab22fe13d7f3?utm_campaign=1063&utm_source=git)** | Greensboro, NC, United States | On Site | Dec 03 |
@@ -67,7 +68,6 @@ For a complete list, click the following sortable link below:
 | **[KKR](http://www.kkr.com)** | **[Human Capital Strategy Consultant](https://jobright.ai/jobs/info/6b11a4283e3468f6f3db8fb0?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 03 |
 | **[Farm Bureau Financial Services](https://www.fbfs.com/)** | **[Information Technology Intern – Summer 2027](https://jobright.ai/jobs/info/6b11938bffcc4a68edc4f3c2?utm_campaign=1063&utm_source=git)** | West Des Moines, IA, United States | On Site | Dec 03 |
 | **[Plural Strategy](https://www.pluralstrategy.com/)** | **[Strategy Consulting Intern](https://jobright.ai/jobs/info/6afdf5ab758942b6422b5f7f?utm_campaign=1063&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
-| **[United Educators](https://www.ue.org/)** | **[Risk Consulting Intern](https://jobright.ai/jobs/info/6b1032f09889c880105170da?utm_campaign=1063&utm_source=git)** | Bethesda, MD, United States | Hybrid | Dec 03 |
 | **[Celestica](https://www.celestica.com)** | **[Student Intern, Analytics Centre of Excellence Job Details / Celestica International LP](https://jobright.ai/jobs/info/6afac7d19331e23f79cde030?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 03 |
 | **[Withum](http://www.withum.com)** | **[Valuation Consulting Summer Internship 2027](https://jobright.ai/jobs/info/6b10812e311724ec505fa004?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 03 |
 | **[Kendall Electric](https://www.kendallelectric.com)** | **[Lighting Consultant Intern](https://jobright.ai/jobs/info/6af4be06cd7be4db20d88253?utm_campaign=1063&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 03 |
@@ -91,15 +91,15 @@ For a complete list, click the following sortable link below:
 | **[Terracon](https://www.terracon.com/about/foundation/)** | **[Specialty Engineering and Consulting Intern - CSU Career Fair](https://jobright.ai/jobs/info/6b0f1a397e6652edfa94ed8a?utm_campaign=1063&utm_source=git)** | Fort Collins, CO, United States | On Site | Dec 01 |
 | **[CVS Health](https://www.cvshealth.com/)** | **[Analytics Consulting Services Corporate Internship – Summer 2027 (Undergraduate)](https://jobright.ai/jobs/info/6b0edc9b7e6652edfa94c4fd?utm_campaign=1063&utm_source=git)** | Northbrook, IL, United States | Hybrid | Dec 01 |
 | **[Celonis](https://www.celonis.com)** | **[Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern](https://jobright.ai/jobs/info/6af2dfd710c7aed7786160f8?utm_campaign=1063&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 01 |
-| **[Visa](https://www.visa.com)** | **[Consulting & Analytics, MBA Intern - Summer 2027](https://jobright.ai/jobs/info/6b0e62d57e6652edfa94a4f0?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 01 |
-| ↳ | **[Consulting & Analytics, MBA Intern - Summer 2027](https://jobright.ai/jobs/info/6b0e75888da39f9dd1b91cca?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 01 |
+| **[Visa](https://www.visa.com)** | **[Consulting & Analytics, MBA Intern - Summer 2027](https://jobright.ai/jobs/info/6b0e75888da39f9dd1b91cca?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 01 |
+| ↳ | **[Consulting & Analytics, MBA Intern - Summer 2027](https://jobright.ai/jobs/info/6b0e62d57e6652edfa94a4f0?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 01 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2028 National Tax Office - M&A Tax Consulting Intern](https://jobright.ai/jobs/info/6a9b1ed49c24314c35f97d99?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | On Site | Dec 01 |
 | ↳ | **[2028 National Tax Office - Federal Tax Consulting Intern](https://jobright.ai/jobs/info/6a9b1ec02cdc5958f53eaeb0?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Dec 01 |
 | **[Docusign](http://www.docusign.com)** | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0e2def7e6652edfa949794?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Remote | Nov 30 |
 | ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0e132e2899ca384738cc2d?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
-| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd2560a56e5406e57bfeef?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
 | ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0502ec7fd2e33bde0988c3?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Remote | Nov 30 |
 | ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd1e63e7a1d93332110186?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
+| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd2560a56e5406e57bfeef?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 30 |
 | **[ECG Management Consultants](http://www.ecgmc.com)** | **[Healthcare Consulting Internship, Advanced-Degree Students, Class of 2028](https://jobright.ai/jobs/info/6b05b4fdd43f730eab59537e?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | Hybrid | Nov 30 |
 | **[Sargent & Lundy](http://www.sargentlundy.com)** | **[Grid Interconnection Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6a99c8a190a313642c652c0c?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | On Site | Nov 30 |
 | **[Protiviti](http://www.protiviti.com)** | **[Charlotte Technology Consulting Intern - 2027](https://jobright.ai/jobs/info/6b0dd746621caf01dbd9ee40?utm_campaign=1063&utm_source=git)** | Charlotte, North Carolina, United States | Hybrid | Nov 29 |
