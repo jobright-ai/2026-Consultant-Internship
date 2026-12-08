@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[TikTok USDS Joint Venture](https://usdsjv.tiktok.com)** | **[Mobility Operation Analyst Project Intern (HROP) - 2027 Start](https://jobright.ai/jobs/info/6b175e02752291562189da72?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | On Site | Dec 07 |
+| **[Health Advances](http://www.healthadvances.com)** | **[MBA Intern (Summer 2027)](https://jobright.ai/jobs/info/6b04d94e7fd2e33bde097de6?utm_campaign=1063&utm_source=git)** | Newton, MA, United States | On Site | Dec 07 |
 | **[Cboe Global Markets](http://www.cboe.com)** | **[Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op/Internship), Toronto](https://jobright.ai/jobs/info/6b17069ecdbb1ec8fa4aac4e?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 07 |
 | **[ByteDance](http://bytedance.com)** | **[Mobility Operation Analyst Project Intern (HROP) - 2027 Start](https://jobright.ai/jobs/info/6b172e05bacfefb9f725d382?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | On Site | Dec 07 |
 | **[DIFFvelopment](https://diffvelopment.org)** | **[Summer Consultrepreneurship (Internship)](https://jobright.ai/jobs/info/6b16fc4dbacfefb9f725b047?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 07 |
@@ -91,9 +91,9 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Cybersecurity Intern - Security Consulting](https://jobright.ai/jobs/info/6b12a10059467c9f3c09bdbb?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 04 |
 | **[KPMG Canada](https://www.kpmg.se)** | **[Montréal Consultant, Internship (Summer '27)](https://jobright.ai/jobs/info/6b11de69085aa0770a930269?utm_campaign=1063&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 04 |
 | **[City of Takoma Park](https://takomaparkmd.gov)** | **[Planning Intern](https://jobright.ai/jobs/info/6b12808e16fb26a9adf315f1?utm_campaign=1063&utm_source=git)** | Takoma Park, MD, United States | Hybrid | Dec 04 |
-| **[Leidos](https://www.leidos.com)** | **[Gas Consulting Intern](https://jobright.ai/jobs/info/6b11d8ceceef8eadd2d706e7?utm_campaign=1063&utm_source=git)** | Baltimore, MD, United States | Hybrid | Dec 03 |
+| **[Leidos](https://www.leidos.com)** | **[Gas Consulting Intern](https://jobright.ai/jobs/info/6b11d8bc59467c9f3c096ee5?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 03 |
 | ↳ | **[Gas Consulting Intern](https://jobright.ai/jobs/info/6b11d89059467c9f3c096ebf?utm_campaign=1063&utm_source=git)** | Denver, CO, United States | Hybrid | Dec 03 |
-| ↳ | **[Gas Consulting Intern](https://jobright.ai/jobs/info/6b11d8bc59467c9f3c096ee5?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 03 |
+| ↳ | **[Gas Consulting Intern](https://jobright.ai/jobs/info/6b11d8ceceef8eadd2d706e7?utm_campaign=1063&utm_source=git)** | Baltimore, MD, United States | Hybrid | Dec 03 |
 | **[Ryan](http://ryan.com)** | **[Summer 2027 Severance Tax Consulting Intern - Houston, TX](https://jobright.ai/jobs/info/6b132c7b8871bada0e280511?utm_campaign=1063&utm_source=git)** | Houston, TX, United States | On Site | Dec 03 |
 | **[ProArch](http://www.proarch.com/)** | **[Cybersecurity Intern - Security Consulting](https://jobright.ai/jobs/info/6b12a72a16fb26a9adf31e38?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | Remote | Dec 03 |
 | **[Mercedes-Benz Vans USA](https://mbvans.com/)** | **[Retail Training Junior Associate Consultant (Intern)](https://jobright.ai/jobs/info/6b11fe5f085aa0770a931983?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 03 |
@@ -118,7 +118,7 @@ For a complete list, click the following sortable link below:
 | **[AECOM](http://www.aecom.com/)** | **[Consulting Services Intern](https://jobright.ai/jobs/info/6b1054250e58d1ef57a4163e?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 02 |
 | ↳ | **[Consulting Services Intern](https://jobright.ai/jobs/info/6b1054029889c88010518b8b?utm_campaign=1063&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Dec 02 |
 | **[Deepki](http://deepki.com/)** | **[Sustainability Consulting Internship (from January 2027 - 4 to 6 months min) - London - (F/M/X)](https://jobright.ai/jobs/info/6b0fed5a4594df9bdec199e8?utm_campaign=1063&utm_source=git)** | New York, NY, United States | Hybrid | Dec 02 |
-| **[AECOM](http://www.aecom.com/)** | **[Consulting Services Intern](https://jobright.ai/jobs/info/6b07574f20135524ca72be51?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 02 |
+| **[AECOM](http://www.aecom.com/)** | **[Consulting Services Intern](https://jobright.ai/jobs/info/6b0756d908b131a5c6579b8a?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 02 |
 | **[Nuclear Promise X](https://www.npxinnovation.ca)** | **[Nuclear Digital Consulting Intern](https://jobright.ai/jobs/info/6a677b635d2a117fb9ceb96d?utm_campaign=1063&utm_source=git)** | Ontario | Remote | Dec 02 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Winter Outsourced Finance and Accounting Consultant Intern](https://jobright.ai/jobs/info/6ad62d4967bec1d0d9c6bd26?utm_campaign=1063&utm_source=git)** | Denver, Colorado, United States | Hybrid | Dec 02 |
 | **[Klick](https://www.klick.com)** | **[Associate Data Solutions Consultant, Summer 2027](https://jobright.ai/jobs/info/6b0f85527f9bce3d56c5afbb?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 01 |
