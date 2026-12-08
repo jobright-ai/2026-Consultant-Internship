@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Arup](http://www.arup.com)** | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf4427f9ead6668e9d418?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 08 |
+| ↳ | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf44f7d1820d918c25646?utm_campaign=1063&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 08 |
 | **[Synerga Partners](synergapartners.com)** | **[Government and Infrastructure Consulting Intern](https://jobright.ai/jobs/info/6b17ce51752291562189f8e1?utm_campaign=1063&utm_source=git)** | New Orleans, LA, United States | On Site | Dec 08 |
 | **[TikTok USDS Joint Venture](https://usdsjv.tiktok.com)** | **[Mobility Operation Analyst Project Intern (HROP) - 2027 Start](https://jobright.ai/jobs/info/6b17cddea9b2dca430aedbc1?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | On Site | Dec 08 |
 | **[Community Health Alliance](http://www.communityhealthalliance.com)** | **[Crisis Consultant Intern, 988](https://jobright.ai/jobs/info/6b1787a7b9f85466568f67e4?utm_campaign=1063&utm_source=git)** | Fairfield, OH, United States | On Site | Dec 07 |
@@ -66,8 +68,8 @@ For a complete list, click the following sortable link below:
 | **[DIFFvelopment](https://diffvelopment.org)** | **[Summer Consultrepreneurship (Internship)](https://jobright.ai/jobs/info/6b16fc4dbacfefb9f725b047?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 07 |
 | **[Corcentric](https://www.corcentric.com)** | **[Intern, Advisory](https://jobright.ai/jobs/info/6b1361c88871bada0e2824db?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 07 |
 | **[1898 & Co.](https://1898andco.burnsmcd.com)** | **[Technology Consulting Intern - 1898 & Co. (Wallingford)](https://jobright.ai/jobs/info/6aa4cf6982e82a31997bacfc?utm_campaign=1063&utm_source=git)** | Wallingford, CT, United States | On Site | Dec 07 |
-| **[Health Care Service Corporation](https://www.hcsc.com)** | **[Early Careers - Process Consultant Senior Intern](https://jobright.ai/jobs/info/6ad77ea3950ef68d51840869?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 06 |
-| ↳ | **[Early Careers - Process Consultant Intern](https://jobright.ai/jobs/info/6ad94d8be4b94611ab8550f5?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 06 |
+| **[Health Care Service Corporation](https://www.hcsc.com)** | **[Early Careers - Process Consultant Intern](https://jobright.ai/jobs/info/6ad94d8be4b94611ab8550f5?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 06 |
+| ↳ | **[Early Careers - Process Consultant Senior Intern](https://jobright.ai/jobs/info/6ad77ea3950ef68d51840869?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 06 |
 | **[1898 & Co.](https://1898andco.burnsmcd.com)** | **[Business Consulting Intern - 1898 & Co. (Kansas City)](https://jobright.ai/jobs/info/6aa48b20c1928370a285e5e1?utm_campaign=1063&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 06 |
 | **[Burns & McDonnell](http://www.burnsmcd.com)** | **[Business Consulting Intern - 1898 & Co. (Kansas City)](https://jobright.ai/jobs/info/6aa43da4c1928370a285d33c?utm_campaign=1063&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 06 |
 | **[Appian](http://www.appian.com)** | **[Associate Consultant Intern](https://jobright.ai/jobs/info/6a68bb43207d4f2e632e45ae?utm_campaign=1063&utm_source=git)** | McLean, VA, United States | On Site | Dec 06 |
@@ -104,8 +106,8 @@ For a complete list, click the following sortable link below:
 | **[Mercedes-Benz in the UK](https://www.mercedes-benz.co.uk)** | **[Retail Training Junior Associate Consultant (Intern)](https://jobright.ai/jobs/info/6b11f91ed9699dd7c0d91002?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 03 |
 | **[Mercedes-Benz Group AG](http://www.mercedes-benz.com/)** | **[Retail Training Junior Associate Consultant (Intern)](https://jobright.ai/jobs/info/6b11ed46085aa0770a930c3c?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 03 |
 | **[Klick](https://www.klick.com)** | **[Consulting Analyst, Summer 2027](https://jobright.ai/jobs/info/6b11e45b59467c9f3c097573?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 03 |
-| **[Dick Broadcasting Company, Inc.](https://dickbroadcasting.com/)** | **[Internship - Marketing Consultant](https://jobright.ai/jobs/info/6a52e54f9fbdab22fe13d7f3?utm_campaign=1063&utm_source=git)** | Greensboro, NC, United States | On Site | Dec 03 |
-| ↳ | **[Internship - Marketing Consultant](https://jobright.ai/jobs/info/6a212374902d19201c7b657c?utm_campaign=1063&utm_source=git)** | Greensboro,NC,US | On Site | Dec 03 |
+| **[Dick Broadcasting Company, Inc.](https://dickbroadcasting.com/)** | **[Internship - Marketing Consultant](https://jobright.ai/jobs/info/6a212374902d19201c7b657c?utm_campaign=1063&utm_source=git)** | Greensboro,NC,US | On Site | Dec 03 |
+| ↳ | **[Internship - Marketing Consultant](https://jobright.ai/jobs/info/6a52e54f9fbdab22fe13d7f3?utm_campaign=1063&utm_source=git)** | Greensboro, NC, United States | On Site | Dec 03 |
 | **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Abandoned and Unclaimed Property Consulting](https://jobright.ai/jobs/info/6b11ca261ea92104b5f85a92?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 03 |
 | **[Capco](http://www.capco.com)** | **[Capco Summer Internship Program - Sales - CHI 2027](https://jobright.ai/jobs/info/6b11b2883a8d78505c9be668?utm_campaign=1063&utm_source=git)** | Chicago, Illinois, United States | On Site | Dec 03 |
 | **[DriveWealth](https://drivewealth.com)** | **[AI Consulting Associate Program (AI CAP) People Analytics Intern, Summer 2027](https://jobright.ai/jobs/info/6afdc3950324c008a17e0c61?utm_campaign=1063&utm_source=git)** | Chicago, Illinois, United States | Hybrid | Dec 03 |
@@ -128,5 +130,4 @@ For a complete list, click the following sortable link below:
 | **[Esri](https://www.esri.com)** | **[Professional Services and Consulting Internship - St. Lous, MO](https://jobright.ai/jobs/info/6b0f785c30338aab090ab590?utm_campaign=1063&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 01 |
 | ↳ | **[Professional Services and Consulting Internship](https://jobright.ai/jobs/info/6b0f7845a82a4233599bb408?utm_campaign=1063&utm_source=git)** | Redlands, CA, United States | On Site | Dec 01 |
 | **[KeyBank](http://www.key.com/personal/index.jsp?key=com)** | **[2027 Summer Research & Insights Internship - Cleveland, OH](https://jobright.ai/jobs/info/6b0f38c51878ab7c82033e7d?utm_campaign=1063&utm_source=git)** | Brooklyn, OH, United States | Hybrid | Dec 01 |
-| **[CVS Health](https://www.cvshealth.com/)** | **[Analytics Consulting Services Corporate Internship – Summer 2027 (Undergraduate)](https://jobright.ai/jobs/info/6b0edc9b7e6652edfa94c4fd?utm_campaign=1063&utm_source=git)** | Northbrook, IL, United States | Hybrid | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
