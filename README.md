@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Marsh People Solutions](http://www.mercer.com)** | **[Environmental Consulting and Risk Management Intern](https://jobright.ai/jobs/info/6ac46b59064da25272e12957?utm_campaign=1063&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 10 |
 | **[RS&H](https://www.rsandh.com)** | **[Sustainability Consultant Intern](https://jobright.ai/jobs/info/6b1a0bca75b6738bbb62cf71?utm_campaign=1063&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 09 |
 | **[Kaiser Permanente](https://healthy.kaiserpermanente.org)** | **[Clinical Consulting Master's Intern](https://jobright.ai/jobs/info/6b1a484518e1c1bd2ce4c40d?utm_campaign=1063&utm_source=git)** | Pasadena, CA, United States | On Site | Dec 09 |
 | **[TruSummit Solutions](https://trusummitsolutions.com)** | **[Business & Technology Consulting Internship](https://jobright.ai/jobs/info/6b1a0d8675b6738bbb62d192?utm_campaign=1063&utm_source=git)** | East Coast, United States | Remote | Dec 09 |
@@ -66,7 +67,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b12d98fdf06825c356f69f6?utm_campaign=1063&utm_source=git)** | Rochester, NY, United States | On Site | Dec 09 |
 | **[Federated Insurance](https://www.federatedinsurance.com/)** | **[Risk Consultant Intern - Summer 2027 - Sacramento, California/Bay Area](https://jobright.ai/jobs/info/6ac41e24372c01f6cd734101?utm_campaign=1063&utm_source=git)** | Sacramento, CA, United States | On Site | Dec 09 |
 | **[Charles River Associates](http://www.crai.com)** | **[(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0620523e56157448ed3a24?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 08 |
-| **[Rockwell Automation](http://www.rockwellautomation.com)** | **[Consulting Analyst Intern (LCS)](https://jobright.ai/jobs/info/6b1a21a1509662e9fafe0d1d?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 08 |
+| **[Rockwell Automation](http://www.rockwellautomation.com)** | **[Consulting Analyst Intern (LCS)](https://jobright.ai/jobs/info/6b1a21974d6c2f815f48ac7c?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 08 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Public Sector & Infrastructure Consulting Intern](https://jobright.ai/jobs/info/6ad7a57367bec1d0d9c77755?utm_campaign=1063&utm_source=git)** | Denver, Colorado, United States | On Site | Dec 08 |
 | **[Adobe](http://www.adobe.com)** | **[2027 University Graduate - Technical Support Consultant](https://jobright.ai/jobs/info/6b19feb75365b0e8b5b44055?utm_campaign=1063&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 08 |
 | **[KPMG Canada](https://kpmg.com/ca/en.html)** | **[Enterprise Solutions: Consultant,  Internship  (May-August '27)](https://jobright.ai/jobs/info/6b184511a54f2b9c74e65844?utm_campaign=1063&utm_source=git)** | Halifax, NS, Canada | On Site | Dec 08 |
@@ -120,5 +121,4 @@ For a complete list, click the following sortable link below:
 | **[Mercedes-Benz Vans USA](https://mbvans.com/)** | **[Retail Training Junior Associate Consultant (Intern)](https://jobright.ai/jobs/info/6b11fe5f085aa0770a931983?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 03 |
 | **[Mercedes-Benz USA](http://www.mbusa.com/)** | **[Retail Training Junior Associate Consultant (Intern)](https://jobright.ai/jobs/info/6b11fe0816fb26a9adf2ea05?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 03 |
 | **[Mercedes-Benz in the UK](https://www.mercedes-benz.co.uk)** | **[Retail Training Junior Associate Consultant (Intern)](https://jobright.ai/jobs/info/6b11f91ed9699dd7c0d91002?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 03 |
-| **[Mercedes-Benz Group AG](http://www.mercedes-benz.com/)** | **[Retail Training Junior Associate Consultant (Intern)](https://jobright.ai/jobs/info/6b11ed46085aa0770a930c3c?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 03 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
