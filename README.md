@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Ignyte Group](https://ignytegroup.com)** | **[Technology Consulting Intern](https://jobright.ai/jobs/info/6b1c3cd85ce7b69084d9ceec?utm_campaign=1063&utm_source=git)** | McLean, VA, United States | Hybrid | Dec 11 |
 | **[Brilyon Ventures](brilyonventures.com)** | **[Technical Sales & Consulting Intern](https://jobright.ai/jobs/info/6b1c0034959ce4f699bf96ab?utm_campaign=1063&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 11 |
 | **[KPMG Canada](https://www.kpmg.se)** | **[GVA Internship Opportunities, Consulting, Fall Internship (September - December 2027)](https://jobright.ai/jobs/info/6aff78d26f4ca73dfeb447d8?utm_campaign=1063&utm_source=git)** | Vancouver, BC, Canada | On Site | Dec 11 |
 | ↳ | **[Victoria Internship Opportunities, Consulting, Fall Internship (September - December 2027)](https://jobright.ai/jobs/info/6aff78d2b47661ae4a62ce8e?utm_campaign=1063&utm_source=git)** | Victoria, British Columbia, Canada | On Site | Dec 11 |
@@ -96,8 +97,8 @@ For a complete list, click the following sortable link below:
 | **[KPMG Canada](https://www.kpmg.se)** | **[Edmonton Consulting Summer Internship, Operations - Government Solutions (May - August 2027)](https://jobright.ai/jobs/info/6afb3e7f7f9ead6668e9fffd?utm_campaign=1063&utm_source=git)** | Edmonton, Alberta, Canada | On Site | Dec 08 |
 | ↳ | **[Calgary Summer Internship, Consulting (May - August 2027)](https://jobright.ai/jobs/info/6afb3e895305ed998d91b868?utm_campaign=1063&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 08 |
 | ↳ | **[Consulting GTA: Consultant, Internship (Summer 2027)](https://jobright.ai/jobs/info/6afb2c3a7f9ead6668e9efd6?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 08 |
-| **[Arup](http://www.arup.com)** | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf4427f9ead6668e9d418?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 08 |
-| ↳ | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf44f7d1820d918c25646?utm_campaign=1063&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 08 |
+| **[Arup](http://www.arup.com)** | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf44f7d1820d918c25646?utm_campaign=1063&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 08 |
+| ↳ | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf4427f9ead6668e9d418?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 08 |
 | **[Community Health Alliance](http://www.communityhealthalliance.com)** | **[Crisis Consultant Intern, 988](https://jobright.ai/jobs/info/6b1787a7b9f85466568f67e4?utm_campaign=1063&utm_source=git)** | Fairfield, OH, United States | On Site | Dec 07 |
 | **[Health Advances](http://www.healthadvances.com)** | **[MBA Intern (Summer 2027)](https://jobright.ai/jobs/info/6b04d94e7fd2e33bde097de6?utm_campaign=1063&utm_source=git)** | Newton, MA, United States | On Site | Dec 07 |
 | **[1898 & Co.](https://1898andco.burnsmcd.com)** | **[Technology Consulting Intern - 1898 & Co. (Kansas City)](https://jobright.ai/jobs/info/6ac121be8ff3fb9b3bc7d1d0?utm_campaign=1063&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 07 |
@@ -107,8 +108,8 @@ For a complete list, click the following sortable link below:
 | **[Corcentric](https://www.corcentric.com)** | **[Intern, Advisory](https://jobright.ai/jobs/info/6b1361c88871bada0e2824db?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 07 |
 | **[1898 & Co.](https://1898andco.burnsmcd.com)** | **[Technology Consulting Intern - 1898 & Co. (Wallingford)](https://jobright.ai/jobs/info/6aa4cf6982e82a31997bacfc?utm_campaign=1063&utm_source=git)** | Wallingford, CT, United States | On Site | Dec 07 |
 | **[CBRE](https://www.cbre.com)** | **[Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op/Internship), Toronto](https://jobright.ai/jobs/info/6b1a9b5f5eb9f35750a96765?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 06 |
-| **[Health Care Service Corporation](https://www.hcsc.com)** | **[Early Careers - Process Consultant Intern](https://jobright.ai/jobs/info/6ad94d8be4b94611ab8550f5?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 06 |
-| ↳ | **[Early Careers - Process Consultant Senior Intern](https://jobright.ai/jobs/info/6ad77ea3950ef68d51840869?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 06 |
+| **[Health Care Service Corporation](https://www.hcsc.com)** | **[Early Careers - Process Consultant Senior Intern](https://jobright.ai/jobs/info/6ad77ea3950ef68d51840869?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 06 |
+| ↳ | **[Early Careers - Process Consultant Intern](https://jobright.ai/jobs/info/6ad94d8be4b94611ab8550f5?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 06 |
 | **[1898 & Co.](https://1898andco.burnsmcd.com)** | **[Business Consulting Intern - 1898 & Co. (Kansas City)](https://jobright.ai/jobs/info/6aa48b20c1928370a285e5e1?utm_campaign=1063&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 06 |
 | **[Burns & McDonnell](http://www.burnsmcd.com)** | **[Business Consulting Intern - 1898 & Co. (Kansas City)](https://jobright.ai/jobs/info/6aa43da4c1928370a285d33c?utm_campaign=1063&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 06 |
 | **[RCLCO](https://www.rclco.com)** | **[2027 Summer Intern, Real Estate Economics & Consulting](https://jobright.ai/jobs/info/6ac927dbfcdafb60c6a4b091?utm_campaign=1063&utm_source=git)** | Austin, TX, United States | On Site | Dec 05 |
@@ -121,5 +122,4 @@ For a complete list, click the following sortable link below:
 | **[Charles River Associates](http://www.crai.com)** | **[(2028 Bachelor's/Master's graduates) Cyber and Forensic Technology Consulting Analyst/Associate Intern (Summer 2027)](https://jobright.ai/jobs/info/6a91a8fc36036300991939f2?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 04 |
 | ↳ | **[(2028 Bachelor's/Master's graduates) Accounting/Business/Finance Consulting Analyst/Associate Intern (Summer 2027)](https://jobright.ai/jobs/info/6a91a8c7a27a2d3c984891c5?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 04 |
 | ↳ | **[(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)](https://jobright.ai/jobs/info/6a91a6e1360363009919390f?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 04 |
-| **[FM](https://www.fm.com)** | **[Consultant Engineering Intern](https://jobright.ai/jobs/info/6ad5de84e4b94611ab837e08?utm_campaign=1063&utm_source=git)** | Parsippany, NJ, United States | On Site | Dec 04 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
