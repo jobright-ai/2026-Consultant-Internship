@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Blackmont Consulting Oxford Branch](https://www.blackmontconsulting.com/)** | **[Business Consultant Internship](https://jobright.ai/jobs/info/6b1ee541ca2a1f46a5948272?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 13 |
 | **[Newmark](https://www.nmrk.com)** | **[Newmark Management Consulting Intern](https://jobright.ai/jobs/info/6aadccc73d96632d741afdc2?utm_campaign=1063&utm_source=git)** | Dallas, TX, United States | On Site | Dec 13 |
 | **[Federated Insurance](https://www.federatedinsurance.com/)** | **[Risk Consultant Intern - Summer 2027 - Hartford, Connecticut](https://jobright.ai/jobs/info/6ac8fcf16355f8776ff16c50?utm_campaign=1063&utm_source=git)** | Hartford, CT, United States | On Site | Dec 13 |
 | **[Oracle](https://www.oracle.com/)** | **[NetSuite ERP Functional Consultant SkillBridge Fellow](https://jobright.ai/jobs/info/6a5af545686b4755d1e17c85?utm_campaign=1063&utm_source=git)** | Continental United States, United States | Remote | Dec 13 |
@@ -97,7 +98,7 @@ For a complete list, click the following sortable link below:
 | **[Federated Insurance](https://www.federatedinsurance.com/)** | **[Risk Consultant Intern - Summer 2027 - Sacramento, California/Bay Area](https://jobright.ai/jobs/info/6ac41e24372c01f6cd734101?utm_campaign=1063&utm_source=git)** | Sacramento, CA, United States | On Site | Dec 09 |
 | **[CohnReznick](http://www.cohnreznick.com/)** | **[Project Finance Consulting Advisory Services - PFC Summer 2027 Internship – Charlotte, NC](https://jobright.ai/jobs/info/6b1af3028a4d453428afe6d6?utm_campaign=1063&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 09 |
 | **[Charles River Associates](http://www.crai.com)** | **[(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0620523e56157448ed3a24?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 08 |
-| **[Rockwell Automation](http://www.rockwellautomation.com)** | **[Consulting Analyst Intern (LCS)](https://jobright.ai/jobs/info/6b1a21974d6c2f815f48ac7c?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 08 |
+| **[Rockwell Automation](http://www.rockwellautomation.com)** | **[Consulting Analyst Intern (LCS)](https://jobright.ai/jobs/info/6b1a21a1509662e9fafe0d1d?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 08 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Public Sector & Infrastructure Consulting Intern](https://jobright.ai/jobs/info/6ad7a57367bec1d0d9c77755?utm_campaign=1063&utm_source=git)** | Denver, Colorado, United States | On Site | Dec 08 |
 | **[KPMG Canada](https://www.kpmg.se)** | **[Enterprise Solutions: Consultant,  Internship  (May-August '27)](https://jobright.ai/jobs/info/6b184511a54f2b9c74e65844?utm_campaign=1063&utm_source=git)** | Halifax, NS, Canada | On Site | Dec 08 |
 | **[Dassault Systèmes](http://www.3ds.com)** | **[INTERNSHIP: Industry Process Consultant](https://jobright.ai/jobs/info/6afbb197c96cba79575c147d?utm_campaign=1063&utm_source=git)** | Mason, OH, United States | Hybrid | Dec 08 |
