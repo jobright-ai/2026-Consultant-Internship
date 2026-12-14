@@ -57,7 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[TikTok USDS Joint Venture](https://usdsjv.tiktok.com)** | **[Mobility Operation Analyst Project Intern (HROP) - 2027 Start](https://jobright.ai/jobs/info/6b1fa6af4ae9a950287ba68b?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | On Site | Dec 14 |
 | **[Meridien Labs](meridienlabs.com)** | **[Technical Sales & Consulting Intern](https://jobright.ai/jobs/info/6b1f9aa7e8907145b65b3e49?utm_campaign=1063&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 13 |
 | **[ByteDance](http://bytedance.com)** | **[Mobility Operation Analyst Project Intern (HROP) - 2027 Start](https://jobright.ai/jobs/info/6b1ef916c556152b40925735?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | On Site | Dec 13 |
 | **[West Monroe](https://www.westmonroe.com)** | **[2027 Platforms & Business Consulting Intern](https://jobright.ai/jobs/info/6a91bd97a27a2d3c98489ce2?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 13 |
@@ -111,8 +110,8 @@ For a complete list, click the following sortable link below:
 | **[KPMG Canada](https://www.kpmg.se)** | **[Edmonton Consulting Summer Internship, Operations - Government Solutions (May - August 2027)](https://jobright.ai/jobs/info/6afb3e7f7f9ead6668e9fffd?utm_campaign=1063&utm_source=git)** | Edmonton, Alberta, Canada | On Site | Dec 08 |
 | ↳ | **[Calgary Summer Internship, Consulting (May - August 2027)](https://jobright.ai/jobs/info/6afb3e895305ed998d91b868?utm_campaign=1063&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 08 |
 | ↳ | **[Consulting GTA: Consultant, Internship (Summer 2027)](https://jobright.ai/jobs/info/6afb2c3a7f9ead6668e9efd6?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 08 |
-| **[Arup](http://www.arup.com)** | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf44f7d1820d918c25646?utm_campaign=1063&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 08 |
-| ↳ | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf4427f9ead6668e9d418?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 08 |
+| **[Arup](http://www.arup.com)** | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf4427f9ead6668e9d418?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 08 |
+| ↳ | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf44f7d1820d918c25646?utm_campaign=1063&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 08 |
 | **[Community Health Alliance](http://www.communityhealthalliance.com)** | **[Crisis Consultant Intern, 988](https://jobright.ai/jobs/info/6b1787a7b9f85466568f67e4?utm_campaign=1063&utm_source=git)** | Fairfield, OH, United States | On Site | Dec 07 |
 | **[Health Advances](http://www.healthadvances.com)** | **[MBA Intern (Summer 2027)](https://jobright.ai/jobs/info/6b04d94e7fd2e33bde097de6?utm_campaign=1063&utm_source=git)** | Newton, MA, United States | On Site | Dec 07 |
 | **[1898 & Co.](https://1898andco.burnsmcd.com)** | **[Technology Consulting Intern - 1898 & Co. (Kansas City)](https://jobright.ai/jobs/info/6ac121be8ff3fb9b3bc7d1d0?utm_campaign=1063&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 07 |
