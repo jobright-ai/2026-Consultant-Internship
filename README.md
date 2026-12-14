@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[TikTok USDS Joint Venture](https://usdsjv.tiktok.com)** | **[Mobility Operation Analyst Project Intern (HROP) - 2027 Start](https://jobright.ai/jobs/info/6b1f6e3a4ae9a950287ba297?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | On Site | Dec 13 |
+| **[TikTok USDS Joint Venture](https://usdsjv.tiktok.com)** | **[Mobility Operation Analyst Project Intern (HROP) - 2027 Start](https://jobright.ai/jobs/info/6b1f7c694ae9a950287ba363?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | On Site | Dec 13 |
 | **[ByteDance](http://bytedance.com)** | **[Mobility Operation Analyst Project Intern (HROP) - 2027 Start](https://jobright.ai/jobs/info/6b1ef916c556152b40925735?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | On Site | Dec 13 |
 | **[West Monroe](https://www.westmonroe.com)** | **[2027 Platforms & Business Consulting Intern](https://jobright.ai/jobs/info/6a91bd97a27a2d3c98489ce2?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 13 |
 | **[Newmark](https://www.nmrk.com)** | **[Newmark Management Consulting Intern](https://jobright.ai/jobs/info/6aadccc73d96632d741afdc2?utm_campaign=1063&utm_source=git)** | Dallas, TX, United States | On Site | Dec 13 |
@@ -85,7 +85,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern](https://jobright.ai/jobs/info/6af2dfd710c7aed7786160f8?utm_campaign=1063&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 10 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Audit IT Consultant Intern](https://jobright.ai/jobs/info/6a97165c455eaf6a08c1a90f?utm_campaign=1063&utm_source=git)** | Denver, Colorado, United States | Hybrid | Dec 10 |
 | **[WTW](https://www.wtwco.com)** | **[Early Careers: Intern, Actuarial Consulting, Retirement (Summer or Fall 2027) – Montreal](https://jobright.ai/jobs/info/6b1ad64862673928271ba505?utm_campaign=1063&utm_source=git)** | Montréal, QC, Canada | Hybrid | Dec 10 |
-| **[Ryan](http://ryan.com)** | **[Summer 2027 Severance Tax Consulting Intern - Houston, TX](https://jobright.ai/jobs/info/6a998f358a8b765bc55f3aa9?utm_campaign=1063&utm_source=git)** | Houston, TX, United States | On Site | Dec 10 |
+| **[Ryan](http://ryan.com)** | **[Summer 2027 Severance Tax Consulting Intern - Houston, TX](https://jobright.ai/jobs/info/6b132c7b8871bada0e280511?utm_campaign=1063&utm_source=git)** | Houston, TX, United States | On Site | Dec 10 |
 | **[Federated Insurance](https://www.federatedinsurance.com/)** | **[Risk Consultant Intern - Summer 2027 - Kansas City, Missouri](https://jobright.ai/jobs/info/6ac503c28ff3fb9b3bc870df?utm_campaign=1063&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 10 |
 | **[Marsh People Solutions](http://www.mercer.com)** | **[Environmental Consulting and Risk Management Intern](https://jobright.ai/jobs/info/6ac46b59064da25272e12957?utm_campaign=1063&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 10 |
 | **[Federated Insurance](https://www.federatedinsurance.com/)** | **[Risk Consultant Intern - Summer 2027 - Detroit, Michigan](https://jobright.ai/jobs/info/6ac40587372c01f6cd7336ae?utm_campaign=1063&utm_source=git)** | Detroit, MI, United States | On Site | Dec 10 |
@@ -118,5 +118,4 @@ For a complete list, click the following sortable link below:
 | **[Cboe Global Markets](http://www.cboe.com)** | **[Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op/Internship), Toronto](https://jobright.ai/jobs/info/6b17069ecdbb1ec8fa4aac4e?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 07 |
 | **[Burns & McDonnell](http://www.burnsmcd.com)** | **[Technology Consulting Intern - 1898 & Co. (Wallingford)](https://jobright.ai/jobs/info/6ac0ff1d4ac55253f5d69d5e?utm_campaign=1063&utm_source=git)** | Wallingford, CT, United States | On Site | Dec 07 |
 | **[Corcentric](https://www.corcentric.com)** | **[Intern, Advisory](https://jobright.ai/jobs/info/6b1361c88871bada0e2824db?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 07 |
-| **[1898 & Co.](https://1898andco.burnsmcd.com)** | **[Technology Consulting Intern - 1898 & Co. (Wallingford)](https://jobright.ai/jobs/info/6aa4cf6982e82a31997bacfc?utm_campaign=1063&utm_source=git)** | Wallingford, CT, United States | On Site | Dec 07 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
