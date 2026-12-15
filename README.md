@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[GM Financial](https://www.gmfinancial.com/)** | **[Intern - Process Excellence](https://jobright.ai/jobs/info/6aac3f2395c707f49dff05f2?utm_campaign=1063&utm_source=git)** | Fort Worth, TX, United States | Hybrid | Dec 15 |
 | **[Federated Insurance](https://www.federatedinsurance.com/)** | **[Risk Consultant Intern - Summer 2027 - Metro Atlanta, Georgia](https://jobright.ai/jobs/info/6b04d15e7fd2e33bde097aff?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 15 |
 | **[GALLO](http://www.gallocareers.com)** | **[MBA IT Internship 2027 Job Details / Gallo](https://jobright.ai/jobs/info/6af549f4cbd2ee75d1560831?utm_campaign=1063&utm_source=git)** | Modesto, CA, United States | Hybrid | Dec 15 |
 | **[Paylocity](http://www.paylocity.com)** | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6afd4806c287c018be3aa719?utm_campaign=1063&utm_source=git)** | Schaumburg, IL, United States | On Site | Dec 14 |
@@ -95,7 +96,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern](https://jobright.ai/jobs/info/6b1b21bc4bab701e690cbdbe?utm_campaign=1063&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Audit IT Consultant Intern](https://jobright.ai/jobs/info/6a97165c455eaf6a08c1a90f?utm_campaign=1063&utm_source=git)** | Denver, Colorado, United States | Hybrid | Dec 10 |
 | **[WTW](https://www.wtwco.com)** | **[Early Careers: Intern, Actuarial Consulting, Retirement (Summer or Fall 2027) – Montreal](https://jobright.ai/jobs/info/6b1ad64862673928271ba505?utm_campaign=1063&utm_source=git)** | Montréal, QC, Canada | Hybrid | Dec 10 |
-| **[Ryan](http://ryan.com)** | **[Summer 2027 Severance Tax Consulting Intern - Houston, TX](https://jobright.ai/jobs/info/6a998f358a8b765bc55f3aa9?utm_campaign=1063&utm_source=git)** | Houston, TX, United States | On Site | Dec 10 |
+| **[Ryan](http://ryan.com)** | **[Summer 2027 Severance Tax Consulting Intern - Houston, TX](https://jobright.ai/jobs/info/6b132c7b8871bada0e280511?utm_campaign=1063&utm_source=git)** | Houston, TX, United States | On Site | Dec 10 |
 | **[Federated Insurance](https://www.federatedinsurance.com/)** | **[Risk Consultant Intern - Summer 2027 - Kansas City, Missouri](https://jobright.ai/jobs/info/6ac503c28ff3fb9b3bc870df?utm_campaign=1063&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 10 |
 | **[Marsh People Solutions](http://www.mercer.com)** | **[Environmental Consulting and Risk Management Intern](https://jobright.ai/jobs/info/6ac46b59064da25272e12957?utm_campaign=1063&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 10 |
 | **[Federated Insurance](https://www.federatedinsurance.com/)** | **[Risk Consultant Intern - Summer 2027 - Detroit, Michigan](https://jobright.ai/jobs/info/6ac40587372c01f6cd7336ae?utm_campaign=1063&utm_source=git)** | Detroit, MI, United States | On Site | Dec 10 |
