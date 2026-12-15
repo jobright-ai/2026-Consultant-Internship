@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[GALLO](http://www.gallocareers.com)** | **[MBA IT Internship 2027 Job Details / Gallo](https://jobright.ai/jobs/info/6af549f4cbd2ee75d1560831?utm_campaign=1063&utm_source=git)** | Modesto, CA, United States | Hybrid | Dec 15 |
 | **[Paylocity](http://www.paylocity.com)** | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6afd4806c287c018be3aa719?utm_campaign=1063&utm_source=git)** | Schaumburg, IL, United States | On Site | Dec 14 |
 | **[Government of Nunavut](https://www.gov.nu.ca)** | **[Intern Training and Development Consultant](https://jobright.ai/jobs/info/6b2052544ae9a950287bcbf8?utm_campaign=1063&utm_source=git)** | Nunavut, Canada | On Site | Dec 14 |
 | **[Advantage Capital](http://www.advantagecap.com/)** | **[Tax Credit Consulting Intern](https://jobright.ai/jobs/info/6b201bf75db7d5b78193a802?utm_campaign=1063&utm_source=git)** | Greenville, SC, United States | On Site | Dec 14 |
@@ -111,7 +112,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6b12d75c5be91c60e8da2abc?utm_campaign=1063&utm_source=git)** | Schaumburg, IL, United States | On Site | Dec 09 |
 | **[Federated Insurance](https://www.federatedinsurance.com/)** | **[Risk Consultant Intern - Summer 2027 - Sacramento, California/Bay Area](https://jobright.ai/jobs/info/6ac41e24372c01f6cd734101?utm_campaign=1063&utm_source=git)** | Sacramento, CA, United States | On Site | Dec 09 |
 | **[Charles River Associates](http://www.crai.com)** | **[(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0620523e56157448ed3a24?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 08 |
-| **[Rockwell Automation](http://www.rockwellautomation.com)** | **[Consulting Analyst Intern (LCS)](https://jobright.ai/jobs/info/6b1a21974d6c2f815f48ac7c?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 08 |
+| **[Rockwell Automation](http://www.rockwellautomation.com)** | **[Consulting Analyst Intern (LCS)](https://jobright.ai/jobs/info/6b1a21a1509662e9fafe0d1d?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 08 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Public Sector & Infrastructure Consulting Intern](https://jobright.ai/jobs/info/6ad7a57367bec1d0d9c77755?utm_campaign=1063&utm_source=git)** | Denver, Colorado, United States | On Site | Dec 08 |
 | **[KPMG Canada](https://www.kpmg.se)** | **[Enterprise Solutions: Consultant,  Internship  (May-August '27)](https://jobright.ai/jobs/info/6b184511a54f2b9c74e65844?utm_campaign=1063&utm_source=git)** | Halifax, NS, Canada | On Site | Dec 08 |
 | **[Dassault Systèmes](http://www.3ds.com)** | **[INTERNSHIP: Industry Process Consultant](https://jobright.ai/jobs/info/6afbb197c96cba79575c147d?utm_campaign=1063&utm_source=git)** | Mason, OH, United States | Hybrid | Dec 08 |
