@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Winthrop Crossing](winthropcrossing.us)** | **[Government and Infrastructure Consulting Intern](https://jobright.ai/jobs/info/6b23bdd1426e365208321c2f?utm_campaign=1063&utm_source=git)** | New Orleans, LA, United States | On Site | Dec 17 |
+| **[Plante Moran](http://www.plantemoran.com)** | **[2027 Public Sector & Infrastructure Consulting Intern](https://jobright.ai/jobs/info/6ad7a57367bec1d0d9c77755?utm_campaign=1063&utm_source=git)** | Denver, Colorado, United States | On Site | Dec 17 |
 | **[Keystone](https://www.keystone.com/)** | **[Summer Consultant, MBA (2027)](https://jobright.ai/jobs/info/6b108d7bff5c11daedfe3e1d?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 17 |
 | **[Charles River Associates](http://www.crai.com)** | **[(2028 Bachelor's/Master's graduates) Accounting/Business/Finance Consulting Analyst/Associate Intern (Summer 2027)](https://jobright.ai/jobs/info/6a91a8c7a27a2d3c984891c5?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 16 |
 | **[Government of Nunavut](https://www.gov.nu.ca)** | **[Intern, Training and Development Consultant](https://jobright.ai/jobs/info/6b231c44665b591caac40269?utm_campaign=1063&utm_source=git)** | Iqaluit, NU, Canada | On Site | Dec 16 |
@@ -107,8 +109,8 @@ For a complete list, click the following sortable link below:
 | **[KPMG Canada](https://www.kpmg.se)** | **[GVA Internship Opportunities, Consulting, Fall Internship (September - December 2027)](https://jobright.ai/jobs/info/6aff78d26f4ca73dfeb447d8?utm_campaign=1063&utm_source=git)** | Vancouver, BC, Canada | On Site | Dec 11 |
 | ↳ | **[Victoria Internship Opportunities, Consulting, Fall Internship (September - December 2027)](https://jobright.ai/jobs/info/6aff78d2b47661ae4a62ce8e?utm_campaign=1063&utm_source=git)** | Victoria, British Columbia, Canada | On Site | Dec 11 |
 | **[WTW](https://www.wtwco.com)** | **[Early Careers: Intern, Actuarial Consulting, Retirement (Winter, Summer or Fall 2028) – Montreal](https://jobright.ai/jobs/info/6b1ae56b5eb9f35750a97f7e?utm_campaign=1063&utm_source=git)** | Montréal, QC, Canada | Hybrid | Dec 10 |
-| **[Celonis](https://www.celonis.com)** | **[Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern](https://jobright.ai/jobs/info/6af2dfd710c7aed7786160f8?utm_campaign=1063&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 10 |
-| ↳ | **[Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern](https://jobright.ai/jobs/info/6b1b21bc4bab701e690cbdbe?utm_campaign=1063&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
+| **[Celonis](https://www.celonis.com)** | **[Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern](https://jobright.ai/jobs/info/6b1b21bc4bab701e690cbdbe?utm_campaign=1063&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
+| ↳ | **[Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern](https://jobright.ai/jobs/info/6af2dfd710c7aed7786160f8?utm_campaign=1063&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 10 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Audit IT Consultant Intern](https://jobright.ai/jobs/info/6a97165c455eaf6a08c1a90f?utm_campaign=1063&utm_source=git)** | Denver, Colorado, United States | Hybrid | Dec 10 |
 | **[WTW](https://www.wtwco.com)** | **[Early Careers: Intern, Actuarial Consulting, Retirement (Summer or Fall 2027) – Montreal](https://jobright.ai/jobs/info/6b1ad64862673928271ba505?utm_campaign=1063&utm_source=git)** | Montréal, QC, Canada | Hybrid | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
