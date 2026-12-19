@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[GALLO](http://www.gallocareers.com)** | **[MBA IT Internship 2027 Job Details / Gallo](https://jobright.ai/jobs/info/6af549f4cbd2ee75d1560831?utm_campaign=1063&utm_source=git)** | Modesto, CA, United States | Hybrid | Dec 19 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Managed IT Consulting Intern](https://jobright.ai/jobs/info/6a97051c246d697dcee02d17?utm_campaign=1063&utm_source=git)** | Denver, Colorado, United States | On Site | Dec 19 |
 | **[Newmark](https://www.nmrk.com)** | **[Newmark Management Consulting Intern](https://jobright.ai/jobs/info/6b25e5a314df4cb6e63c7d8c?utm_campaign=1063&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 18 |
 | **[Hakkōda, an IBM Company](https://hakkoda.io)** | **[Microsoft Consultant Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b25e6328adab3bec560cb1b?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 18 |
@@ -103,8 +104,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[2027 Business Analytics Consulting Intern](https://jobright.ai/jobs/info/6a9704f8d13b4819f39de872?utm_campaign=1063&utm_source=git)** | Denver, Colorado, United States | On Site | Dec 18 |
 | **[Huron](http://www.huronconsultinggroup.com)** | **[Pharmacy Consulting Associate Intern 2027](https://jobright.ai/jobs/info/6b2438804f423626a864d651?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 17 |
 | **[Docusign](http://www.docusign.com)** | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6af2708e62fb9f5fcd897aa6?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 17 |
-| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0502ec7fd2e33bde0988c3?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Remote | Dec 17 |
 | ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd1e63e7a1d93332110186?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 17 |
+| ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0502ec7fd2e33bde0988c3?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Remote | Dec 17 |
 | **[DIFFvelopment](https://diffvelopment.org)** | **[Summer Consultrepreneurship (Internship)](https://jobright.ai/jobs/info/6b23fcf2d32cd76f641e4ce7?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 17 |
 | **[Precision AQ](http://www.precisionaq.com)** | **[Summer 2027 Internship, Market Access Consulting](https://jobright.ai/jobs/info/6ab2e3f978c69ff506c41097?utm_campaign=1063&utm_source=git)** | New York, NY, United States | On Site | Dec 17 |
 | **[Aperture LLC](https://www.aperturellc.com/)** | **[Intern - Construction Consultant](https://jobright.ai/jobs/info/6aff7d6cdd029d798066cf86?utm_campaign=1063&utm_source=git)** | Denver, CO, United States | On Site | Dec 17 |
@@ -129,7 +130,6 @@ For a complete list, click the following sortable link below:
 | **[GM Financial](https://www.gmfinancial.com/)** | **[Intern - Process Excellence](https://jobright.ai/jobs/info/6aac3f2395c707f49dff05f2?utm_campaign=1063&utm_source=git)** | Fort Worth, TX, United States | Hybrid | Dec 15 |
 | **[Farm Bureau Financial Services](https://www.fbfs.com/)** | **[IT Business Management Intern – Summer 2027](https://jobright.ai/jobs/info/6b11938bffcc4a68edc4f3c2?utm_campaign=1063&utm_source=git)** | West Des Moines, IA, United States | On Site | Dec 15 |
 | **[Federated Insurance](https://www.federatedinsurance.com/)** | **[Risk Consultant Intern - Summer 2027 - Metro Atlanta, Georgia](https://jobright.ai/jobs/info/6b04d15e7fd2e33bde097aff?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 15 |
-| **[GALLO](http://www.gallocareers.com)** | **[MBA IT Internship 2027 Job Details / Gallo](https://jobright.ai/jobs/info/6af549f4cbd2ee75d1560831?utm_campaign=1063&utm_source=git)** | Modesto, CA, United States | Hybrid | Dec 15 |
 | **[Paylocity](http://www.paylocity.com)** | **[Implementation Consultant Intern](https://jobright.ai/jobs/info/6afd4806c287c018be3aa719?utm_campaign=1063&utm_source=git)** | Schaumburg, IL, United States | On Site | Dec 14 |
 | **[CVS Health](https://www.cvshealth.com/)** | **[Analytics Consulting Services Corporate Internship – Summer 2027 (Undergraduate)](https://jobright.ai/jobs/info/6b0edc9b7e6652edfa94c4fd?utm_campaign=1063&utm_source=git)** | Northbrook, IL, United States | Hybrid | Dec 14 |
 | **[Government of Nunavut](https://www.gov.nu.ca)** | **[Intern Training and Development Consultant](https://jobright.ai/jobs/info/6b2052544ae9a950287bcbf8?utm_campaign=1063&utm_source=git)** | Nunavut, Canada | On Site | Dec 14 |
