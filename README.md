@@ -88,18 +88,18 @@ For a complete list, click the following sortable link below:
 | **[IBM](http://www.ibm.com)** | **[Federal Consulting Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b257e0cb389ac6326ac14f1?utm_campaign=1063&utm_source=git)** | Ottawa, ON, Canada | Hybrid | Dec 18 |
 | ↳ | **[AI & Automation Consultant Intern](https://jobright.ai/jobs/info/6b25611814df4cb6e63c3b6b?utm_campaign=1063&utm_source=git)** | Calgary, AB, Canada | Hybrid | Dec 18 |
 | ↳ | **[Atlantic Consulting Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b2587738adab3bec560a158?utm_campaign=1063&utm_source=git)** | Bedford, NS, Canada | Hybrid | Dec 18 |
-| ↳ | **[Enterprise Strategy Consultant Intern (May 2027 - 4 Months Term)](https://jobright.ai/jobs/info/6b257d9b14df4cb6e63c4d23?utm_campaign=1063&utm_source=git)** | Toronto, Ontario, Canada | Hybrid | Dec 18 |
 | ↳ | **[Federal Consulting Intern, Business Analysis (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b2585d28adab3bec560a07d?utm_campaign=1063&utm_source=git)** | Ottawa, ON, Canada | Hybrid | Dec 18 |
-| ↳ | **[Microsoft Consultant Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b257fb1b389ac6326ac1643?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 18 |
+| ↳ | **[Enterprise Strategy Consultant Intern (May 2027 - 4 Months Term)](https://jobright.ai/jobs/info/6b257d9b14df4cb6e63c4d23?utm_campaign=1063&utm_source=git)** | Toronto, Ontario, Canada | Hybrid | Dec 18 |
 | ↳ | **[Financial Services Consultant Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b257dfe14df4cb6e63c4dc8?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 18 |
+| ↳ | **[Microsoft Consultant Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b257fb1b389ac6326ac1643?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 18 |
 | ↳ | **[Cyber Security Consultant Associate (May 2027)](https://jobright.ai/jobs/info/6b2588ca095adb9185285d4b?utm_campaign=1063&utm_source=git)** | Toronto, Ontario, Canada | Hybrid | Dec 18 |
-| ↳ | **[X-Force Incident Response Consultant Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b257f8b8c05d77f412658d5?utm_campaign=1063&utm_source=git)** | Toronto, Ontario, Canada | Hybrid | Dec 18 |
-| ↳ | **[Organizational Change Management Consultant Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b257fb3095adb91852858e4?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 18 |
-| ↳ | **[Salesforce Consulting & GTM Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b257e0f095adb918528577e?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 18 |
 | ↳ | **[Organizational Change Management Consultant Intern](https://jobright.ai/jobs/info/6b257f508adab3bec5609cc2?utm_campaign=1063&utm_source=git)** | Montreal, QC, Canada | Hybrid | Dec 18 |
+| ↳ | **[Salesforce Consulting & GTM Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b257e0f095adb918528577e?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 18 |
+| ↳ | **[Organizational Change Management Consultant Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b257fb3095adb91852858e4?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 18 |
 | ↳ | **[Oracle Consultant Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b257eb1b389ac6326ac157c?utm_campaign=1063&utm_source=git)** | Montreal, QC, Canada | Hybrid | Dec 18 |
-| ↳ | **[IBM Payments Centre Strategy and Business Consultant Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b257ffc6b78cb6383705c05?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 18 |
+| ↳ | **[X-Force Incident Response Consultant Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b257f8b8c05d77f412658d5?utm_campaign=1063&utm_source=git)** | Toronto, Ontario, Canada | Hybrid | Dec 18 |
 | ↳ | **[Digital Product and Delivery Consultant Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b257f388adab3bec5609ca9?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 18 |
+| ↳ | **[IBM Payments Centre Strategy and Business Consultant Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b257ffc6b78cb6383705c05?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 18 |
 | ↳ | **[Data Services Consultant Intern (May 2027 - 8 Months)](https://jobright.ai/jobs/info/6b257f81b389ac6326ac161a?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 18 |
 | ↳ | **[Atlantic Consulting Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b2585c26b78cb6383705ef3?utm_campaign=1063&utm_source=git)** | Halifax, NS, Canada | Hybrid | Dec 18 |
 | ↳ | **[Cyber Security Consultant Intern (May 2027 - 12 Months)](https://jobright.ai/jobs/info/6b257e906b78cb6383705ae8?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 18 |
@@ -112,7 +112,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[2027 Audit IT Consultant Intern](https://jobright.ai/jobs/info/6a97165c455eaf6a08c1a90f?utm_campaign=1063&utm_source=git)** | Denver, Colorado, United States | Hybrid | Dec 18 |
 | ↳ | **[2027 Business Analytics Consulting Intern](https://jobright.ai/jobs/info/6a9704f8d13b4819f39de872?utm_campaign=1063&utm_source=git)** | Denver, Colorado, United States | On Site | Dec 18 |
 | **[Huron](http://www.huronconsultinggroup.com)** | **[Pharmacy Consulting Associate Intern 2027](https://jobright.ai/jobs/info/6b2438804f423626a864d651?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 17 |
-| **[Docusign](http://www.docusign.com)** | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6af2708e62fb9f5fcd897aa6?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 17 |
+| **[Docusign](http://www.docusign.com)** | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd2560a56e5406e57bfeef?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 17 |
 | ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6acd1e63e7a1d93332110186?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 17 |
 | ↳ | **[Solution Consultant Intern](https://jobright.ai/jobs/info/6b0502ec7fd2e33bde0988c3?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | Remote | Dec 17 |
 | **[DIFFvelopment](https://diffvelopment.org)** | **[Summer Consultrepreneurship (Internship)](https://jobright.ai/jobs/info/6b23fcf2d32cd76f641e4ce7?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 17 |
@@ -130,5 +130,4 @@ For a complete list, click the following sortable link below:
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Summer Healthcare Strategy & Operations Consulting Intern](https://jobright.ai/jobs/info/6a9611219fcec544237312e1?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Dec 16 |
 | **[CapTech](http://www.captechconsulting.com)** | **[Consulting Internship: UX/Product Design (Summer 2027)](https://jobright.ai/jobs/info/6aff4219aea17e3f50eaf0e7?utm_campaign=1063&utm_source=git)** | Richmond, VA, United States | On Site | Dec 16 |
 | **[Hightower](https://hightoweraccess.com)** | **[Advisor Services Internship](https://jobright.ai/jobs/info/6b05d7fd0a025d0ca4ff5e3c?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | On Site | Dec 16 |
-| **[Charles River Associates](http://www.crai.com)** | **[(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0620523e56157448ed3a24?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 16 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
