@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Sterling Bridge](https://www.linkedin.com/company/108601841)** | **[Technical Sales & Consulting Internship](https://jobright.ai/jobs/info/6b2fa507a1c613142a3b336d?utm_campaign=1063&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 26 |
 | **[Klick](https://www.klick.com)** | **[Consulting Analyst, Summer 2027](https://jobright.ai/jobs/info/6b11e38a59467c9f3c09750b?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 25 |
 | **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Abandoned and Unclaimed Property Consulting](https://jobright.ai/jobs/info/6b11ca261ea92104b5f85a92?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 25 |
 | **[Applied Technical Services, LLC](http://www.atslab.com)** | **[Co-op - Consulting Technician (58738)](https://jobright.ai/jobs/info/6b2ea01a253dbcd7bb021bf6?utm_campaign=1063&utm_source=git)** | Marietta, GA, United States | On Site | Dec 25 |
@@ -92,8 +93,8 @@ For a complete list, click the following sortable link below:
 | **[Health Advances](http://www.healthadvances.com)** | **[MBA Intern (Summer 2027)](https://jobright.ai/jobs/info/6b04d94e7fd2e33bde097de6?utm_campaign=1063&utm_source=git)** | Newton, MA, United States | On Site | Dec 21 |
 | **[ITW](http://www.itw.com/)** | **[Software Consultant- Summer 2027 Intern](https://jobright.ai/jobs/info/6b2978b414df4cb6e63d162a?utm_campaign=1063&utm_source=git)** | Texas, United States | Remote | Dec 21 |
 | **[Attain Partners](http://www.attain.com/)** | **[Summer 2027 Consulting Intern](https://jobright.ai/jobs/info/6b295b9c095adb9185290c6c?utm_campaign=1063&utm_source=git)** | McLean, VA, United States | Hybrid | Dec 21 |
-| **[Marsh People Solutions](http://www.mercer.com)** | **[Government Health Consulting Financial Summer Intern - College Program 2027](https://jobright.ai/jobs/info/6b29607b8c05d77f41270e44?utm_campaign=1063&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 20 |
-| ↳ | **[Government Health Consulting Actuarial Summer Intern - College Program 2027](https://jobright.ai/jobs/info/6b29609814df4cb6e63d083e?utm_campaign=1063&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Dec 20 |
+| **[Marsh People Solutions](http://www.mercer.com)** | **[Government Health Consulting Actuarial Summer Intern - College Program 2027](https://jobright.ai/jobs/info/6b29609814df4cb6e63d083e?utm_campaign=1063&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Dec 20 |
+| ↳ | **[Government Health Consulting Financial Summer Intern - College Program 2027](https://jobright.ai/jobs/info/6b29607b8c05d77f41270e44?utm_campaign=1063&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 20 |
 | **[Axle Logistics](https://axlelogistics.com)** | **[Logistics Consultant Sales Intern (Summer)](https://jobright.ai/jobs/info/6b0c002735efce80a22a3b91?utm_campaign=1063&utm_source=git)** | Knoxville, TN, United States | On Site | Dec 20 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Digital Transformation Services Consulting Intern](https://jobright.ai/jobs/info/6a9611069fcec544237312d7?utm_campaign=1063&utm_source=git)** | Columbus, OH, United States | On Site | Dec 20 |
 | **[Newmark](https://www.nmrk.com)** | **[Newmark Management Consulting Intern](https://jobright.ai/jobs/info/6b26f7a08c05d77f4126aa6c?utm_campaign=1063&utm_source=git)** | Texas, United States | On Site | Dec 19 |
