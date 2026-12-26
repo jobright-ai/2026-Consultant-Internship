@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Klick](https://www.klick.com)** | **[Consulting Analyst, Summer 2027](https://jobright.ai/jobs/info/6b11e38a59467c9f3c09750b?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 25 |
 | **[Applied Technical Services, LLC](http://www.atslab.com)** | **[Co-op - Consulting Technician (58738)](https://jobright.ai/jobs/info/6b2ea01a253dbcd7bb021bf6?utm_campaign=1063&utm_source=git)** | Marietta, GA, United States | On Site | Dec 25 |
 | **[Celestica](https://www.celestica.com)** | **[Student Intern, Analytics Centre of Excellence](https://jobright.ai/jobs/info/6b20c952999440b862fdd946?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 25 |
 | **[The MJ Companies](https://themjcos.com)** | **[Pharmacy Consultant Internship](https://jobright.ai/jobs/info/6af5e816a4a5218a07e8130e?utm_campaign=1063&utm_source=git)** | Carmel, IN, United States | On Site | Dec 25 |
