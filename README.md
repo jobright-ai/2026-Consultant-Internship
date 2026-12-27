@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[ByteDance](http://bytedance.com)** | **[Mobility Operation Analyst Project Intern (HROP) - 2027 Start](https://jobright.ai/jobs/info/6b0569e6707ad7f3505385d7?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | On Site | Dec 27 |
 | **[Wilshire](http://wilshire.com/)** | **[Internship: Client Solutions (Summer 2027)](https://jobright.ai/jobs/info/6b13476c8871bada0e2815b8?utm_campaign=1063&utm_source=git)** | Santa Monica, CA, United States | Hybrid | Dec 26 |
 | **[Nexora Solutions](https://www.linkedin.com/company/74301328)** | **[Technical Sales & Consulting Intern](https://jobright.ai/jobs/info/6b2fc6d7253dbcd7bb022f86?utm_campaign=1063&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 26 |
 | **[Sterling Bridge](https://www.linkedin.com/company/108601841)** | **[Technical Sales & Consulting Internship](https://jobright.ai/jobs/info/6b2fa507a1c613142a3b336d?utm_campaign=1063&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 26 |
