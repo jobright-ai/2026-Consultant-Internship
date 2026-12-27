@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Burns & McDonnell](http://www.burnsmcd.com)** | **[Technology Consulting Intern - 1898 & Co. (Kansas City)](https://jobright.ai/jobs/info/6ac1060cd9621c5b283989c6?utm_campaign=1063&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 27 |
 | **[ByteDance](http://bytedance.com)** | **[Mobility Operation Analyst Project Intern (HROP) - 2027 Start](https://jobright.ai/jobs/info/6b0569e6707ad7f3505385d7?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | On Site | Dec 27 |
 | **[Wilshire](http://wilshire.com/)** | **[Internship: Client Solutions (Summer 2027)](https://jobright.ai/jobs/info/6b13476c8871bada0e2815b8?utm_campaign=1063&utm_source=git)** | Santa Monica, CA, United States | Hybrid | Dec 26 |
 | **[Klick](https://www.klick.com)** | **[Consulting Analyst, Summer 2027](https://jobright.ai/jobs/info/6b11e38a59467c9f3c09750b?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 25 |
