@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Future Mode](https://www.linkedin.com/company/80148032)** | **[Consulting Analyst Intern 2027](https://jobright.ai/jobs/info/6b30967f241a73c892d45b9a?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 26 |
 | **[Wilshire](http://wilshire.com/)** | **[Internship: Client Solutions (Summer 2027)](https://jobright.ai/jobs/info/6b13476c8871bada0e2815b8?utm_campaign=1063&utm_source=git)** | Santa Monica, CA, United States | Hybrid | Dec 26 |
 | **[Nexora Solutions](https://www.linkedin.com/company/74301328)** | **[Technical Sales & Consulting Intern](https://jobright.ai/jobs/info/6b2fc6d7253dbcd7bb022f86?utm_campaign=1063&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 26 |
 | **[Sterling Bridge](https://www.linkedin.com/company/108601841)** | **[Technical Sales & Consulting Internship](https://jobright.ai/jobs/info/6b2fa507a1c613142a3b336d?utm_campaign=1063&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 26 |
@@ -79,8 +80,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[2027 Cybersecurity & Cloud and Infrastructure Consulting Intern](https://jobright.ai/jobs/info/6b2c0b087906d2159fe4822b?utm_campaign=1063&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Dec 23 |
 | **[IBM](http://www.ibm.com)** | **[Strategy Consultant Intern 2027](https://jobright.ai/jobs/info/6b2c0926b9c5ea21ace0a733?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | On Site | Dec 23 |
 | **[Klick](https://www.klick.com)** | **[Associate Data Solutions Consultant, Summer 2027](https://jobright.ai/jobs/info/6b0f6b0af9455b0083ac1d6b?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 23 |
-| **[BDO Canada](http://www.bdo.ca/en/pages/default.aspx)** | **[Co-op or Intern, Technical Consulting (Data Engineering, DevOps Engineering, Full Stack Development) - May 2027](https://jobright.ai/jobs/info/6b2c088d3e6a59afa76cadc9?utm_campaign=1063&utm_source=git)** | Toronto, Ontario, Canada | Hybrid | Dec 23 |
-| ↳ | **[Co-op or Intern, Functional Consulting (Business Applications & Application Engineering) - May 2027](https://jobright.ai/jobs/info/6b2c08788933287d37337034?utm_campaign=1063&utm_source=git)** | Toronto, Ontario, Canada | Hybrid | Dec 23 |
+| **[BDO Canada](http://www.bdo.ca/en/pages/default.aspx)** | **[Co-op or Intern, Functional Consulting (Business Applications & Application Engineering) - May 2027](https://jobright.ai/jobs/info/6b2c08788933287d37337034?utm_campaign=1063&utm_source=git)** | Toronto, Ontario, Canada | Hybrid | Dec 23 |
+| ↳ | **[Co-op or Intern, Technical Consulting (Data Engineering, DevOps Engineering, Full Stack Development) - May 2027](https://jobright.ai/jobs/info/6b2c088d3e6a59afa76cadc9?utm_campaign=1063&utm_source=git)** | Toronto, Ontario, Canada | Hybrid | Dec 23 |
 | ↳ | **[Co-op or Intern, Management Consulting - May 2027](https://jobright.ai/jobs/info/6b2c0885c59bb841665facfe?utm_campaign=1063&utm_source=git)** | Toronto, Ontario, Canada | Hybrid | Dec 23 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Winter Outsourced Finance and Accounting Consultant Intern](https://jobright.ai/jobs/info/6ad62d4967bec1d0d9c6bd26?utm_campaign=1063&utm_source=git)** | Denver, Colorado, United States | Hybrid | Dec 23 |
 | ↳ | **[2028 National Tax Office - Federal Tax Consulting Intern](https://jobright.ai/jobs/info/6a9b1ec02cdc5958f53eaeb0?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Dec 23 |
