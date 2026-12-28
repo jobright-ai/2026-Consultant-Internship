@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Burns & McDonnell](http://www.burnsmcd.com)** | **[Business Consulting Intern - 1898 & Co. (Kansas City)](https://jobright.ai/jobs/info/6aa43da4c1928370a285d33c?utm_campaign=1063&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 28 |
 | **[FutureTech Insights](futuretechinsights.net)** | **[Technical Sales & Consulting Intern](https://jobright.ai/jobs/info/6b31fdb84eb7c84abddac5ec?utm_campaign=1063&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 27 |
 | **[Burns & McDonnell](http://www.burnsmcd.com)** | **[Technology Consulting Intern - 1898 & Co. (Kansas City)](https://jobright.ai/jobs/info/6ac1060cd9621c5b283989c6?utm_campaign=1063&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 27 |
 | **[ByteDance](http://bytedance.com)** | **[Mobility Operation Analyst Project Intern (HROP) - 2027 Start](https://jobright.ai/jobs/info/6b0569e6707ad7f3505385d7?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | On Site | Dec 27 |
