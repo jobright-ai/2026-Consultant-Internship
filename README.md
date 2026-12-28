@@ -95,5 +95,4 @@ For a complete list, click the following sortable link below:
 | **[Arup](http://www.arup.com)** | **[Technical Advisory Intern (Summer 2027)](https://jobright.ai/jobs/info/6b29a5528adab3bec56176af?utm_campaign=1063&utm_source=git)** | New York, NY, United States | On Site | Dec 21 |
 | **[Health Advances](http://www.healthadvances.com)** | **[MBA Intern (Summer 2027)](https://jobright.ai/jobs/info/6b04d94e7fd2e33bde097de6?utm_campaign=1063&utm_source=git)** | Newton, MA, United States | On Site | Dec 21 |
 | **[ITW](http://www.itw.com/)** | **[Software Consultant- Summer 2027 Intern](https://jobright.ai/jobs/info/6b2978b414df4cb6e63d162a?utm_campaign=1063&utm_source=git)** | Texas, United States | Remote | Dec 21 |
-| **[Attain Partners](http://www.attain.com/)** | **[Summer 2027 Consulting Intern](https://jobright.ai/jobs/info/6b295b9c095adb9185290c6c?utm_campaign=1063&utm_source=git)** | McLean, VA, United States | Hybrid | Dec 21 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
