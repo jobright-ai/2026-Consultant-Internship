@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Worthy+Wyld Wellness](https://www.besidestillwatersyoga.com)** | **[Sales Consultant / Corporate & Healthcare Partnerships](https://jobright.ai/jobs/info/6b32e30d253dbcd7bb02c203?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 28 |
+| **[S&P Global](https://www.spglobal.com)** | **[2027 Summer Intern - Consulting (IMPACT) - Houston](https://jobright.ai/jobs/info/6b32e468241a73c892d4dc8b?utm_campaign=1063&utm_source=git)** | Houston, TX, United States | On Site | Dec 28 |
 | **[Arup](http://www.arup.com)** | **[Acoustics/Audio Visual Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6b32a7c6a1c613142a3bb458?utm_campaign=1063&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
 | **[Health Care Service Corporation](https://www.hcsc.com)** | **[Early Careers - Process Consultant Senior Intern](https://jobright.ai/jobs/info/6ad77ea3950ef68d51840869?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 28 |
 | ↳ | **[Early Careers - Process Consultant Intern](https://jobright.ai/jobs/info/6ad94d8be4b94611ab8550f5?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 28 |
@@ -84,8 +86,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[2027 Cybersecurity & Cloud and Infrastructure Consulting Intern](https://jobright.ai/jobs/info/6b2c14c17906d2159fe48932?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 23 |
 | ↳ | **[2027 Cybersecurity & Cloud and Infrastructure Consulting Intern](https://jobright.ai/jobs/info/6b2c0b087906d2159fe4822b?utm_campaign=1063&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Dec 23 |
 | **[Klick](https://www.klick.com)** | **[Associate Data Solutions Consultant, Summer 2027](https://jobright.ai/jobs/info/6b0f6b0af9455b0083ac1d6b?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 23 |
-| **[BDO Canada](http://www.bdo.ca/en/pages/default.aspx)** | **[Co-op or Intern, Functional Consulting (Business Applications & Application Engineering) - May 2027](https://jobright.ai/jobs/info/6b2c08788933287d37337034?utm_campaign=1063&utm_source=git)** | Toronto, Ontario, Canada | Hybrid | Dec 23 |
-| ↳ | **[Co-op or Intern, Technical Consulting (Data Engineering, DevOps Engineering, Full Stack Development) - May 2027](https://jobright.ai/jobs/info/6b2c088d3e6a59afa76cadc9?utm_campaign=1063&utm_source=git)** | Toronto, Ontario, Canada | Hybrid | Dec 23 |
+| **[BDO Canada](http://www.bdo.ca/en/pages/default.aspx)** | **[Co-op or Intern, Technical Consulting (Data Engineering, DevOps Engineering, Full Stack Development) - May 2027](https://jobright.ai/jobs/info/6b2c088d3e6a59afa76cadc9?utm_campaign=1063&utm_source=git)** | Toronto, Ontario, Canada | Hybrid | Dec 23 |
+| ↳ | **[Co-op or Intern, Functional Consulting (Business Applications & Application Engineering) - May 2027](https://jobright.ai/jobs/info/6b2c08788933287d37337034?utm_campaign=1063&utm_source=git)** | Toronto, Ontario, Canada | Hybrid | Dec 23 |
 | ↳ | **[Co-op or Intern, Management Consulting - May 2027](https://jobright.ai/jobs/info/6b2c0885c59bb841665facfe?utm_campaign=1063&utm_source=git)** | Toronto, Ontario, Canada | Hybrid | Dec 23 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Winter Outsourced Finance and Accounting Consultant Intern](https://jobright.ai/jobs/info/6ad62d4967bec1d0d9c6bd26?utm_campaign=1063&utm_source=git)** | Denver, Colorado, United States | Hybrid | Dec 23 |
 | ↳ | **[2028 National Tax Office - Federal Tax Consulting Intern](https://jobright.ai/jobs/info/6a9b1ec02cdc5958f53eaeb0?utm_campaign=1063&utm_source=git)** | Southfield, Michigan, United States | Hybrid | Dec 23 |
