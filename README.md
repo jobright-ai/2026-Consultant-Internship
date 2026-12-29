@@ -95,5 +95,4 @@ For a complete list, click the following sortable link below:
 | **[Wavestone](https://www.wavestone.com)** | **[Internship Summer 2027 – Graduate Level (Business Consulting)](https://jobright.ai/jobs/info/6b2c20abc59bb841665fbed1?utm_campaign=1063&utm_source=git)** | Pittsburgh, Pennsylvania, United States | Hybrid | Dec 22 |
 | **[Tata Consultancy Services](http://www.tcs.com)** | **[AI for Automotive Consulting Intern](https://jobright.ai/jobs/info/6b2af7522c400b47be4a497f?utm_campaign=1063&utm_source=git)** | Troy, MI, United States | On Site | Dec 22 |
 | ↳ | **[AI for Automotive Consulting Intern](https://jobright.ai/jobs/info/6b2aeb4a2c400b47be4a43d7?utm_campaign=1063&utm_source=git)** | Troy, MI, United States | On Site | Dec 22 |
-| **[StrategyCorp](https://strategycorp.com)** | **[Intern - Government Relations, Management Consulting, and Communications](https://jobright.ai/jobs/info/6a9665c7455eaf6a08c172ae?utm_campaign=1063&utm_source=git)** | Ottawa, ON, Canada | Hybrid | Dec 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
