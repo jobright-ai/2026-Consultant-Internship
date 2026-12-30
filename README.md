@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Dematic](http://www.dematic.com/en)** | **[Service Solution Consulting Intern](https://jobright.ai/jobs/info/6b1a80edc431073053250572?utm_campaign=1063&utm_source=git)** | Grand Rapids, MI, United States | Hybrid | Dec 30 |
+| **[ECG Management Consultants](http://www.ecgmc.com)** | **[Healthcare Consulting Internship, Advanced-Degree Students, Class of 2028](https://jobright.ai/jobs/info/6b3518604c09c305ccd910f8?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 30 |
 | **[Arup](http://www.arup.com)** | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf44f7d1820d918c25646?utm_campaign=1063&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 30 |
 | ↳ | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf4427f9ead6668e9d418?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 30 |
 | ↳ | **[Acoustics/Audio Visual Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6b32a7c6a1c613142a3bb458?utm_campaign=1063&utm_source=git)** | New York, NY, United States | On Site | Dec 30 |
@@ -92,5 +94,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Technology Consulting Intern - 1898 & Co. (Wallingford)](https://jobright.ai/jobs/info/6b2e4a75241a73c892d42d3c?utm_campaign=1063&utm_source=git)** | Wallingford, CT, United States | On Site | Dec 25 |
 | **[Hirevue](https://www.hirevue.com)** | **[Integrations Consultant Intern / Fully Remote USA](https://jobright.ai/jobs/info/6b060a8d45a65b5da366db6c?utm_campaign=1063&utm_source=git)** | United States | Remote | Dec 24 |
 | **[Resultant](https://resultant.com/)** | **[M&A Consulting Intern - (Hybrid in Chicago)](https://jobright.ai/jobs/info/6b109695fb61782b6f9d0ee3?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 24 |
-| **[IBM](http://www.ibm.com)** | **[SAP Consultant Intern (May 2027 - 4 Months)](https://jobright.ai/jobs/info/6b2c5c80b9c5ea21ace0d11d?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
