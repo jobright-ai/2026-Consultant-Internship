@@ -57,8 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Arup](http://www.arup.com)** | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf4427f9ead6668e9d418?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 30 |
-| ↳ | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf44f7d1820d918c25646?utm_campaign=1063&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 30 |
+| **[Arup](http://www.arup.com)** | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf44f7d1820d918c25646?utm_campaign=1063&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 30 |
+| ↳ | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf4427f9ead6668e9d418?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 30 |
 | ↳ | **[Acoustics/Audio Visual Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6b32a7c6a1c613142a3bb458?utm_campaign=1063&utm_source=git)** | New York, NY, United States | On Site | Dec 30 |
 | **[Nota Consulting LLC](https://www.notaconsulting.com)** | **[Intern](https://jobright.ai/jobs/info/6b344c54cf95b79b8de661ea?utm_campaign=1063&utm_source=git)** | Alexandria, VA, United States | On Site | Dec 29 |
 | **[Cboe Global Markets](http://www.cboe.com)** | **[Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op/Internship), Toronto](https://jobright.ai/jobs/info/6b17069ecdbb1ec8fa4aac4e?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 29 |
@@ -74,8 +74,8 @@ For a complete list, click the following sortable link below:
 | **[JLL](http://www.jll.com/)** | **[Consulting Summer 2027 Internship – Pleasanton, CA](https://jobright.ai/jobs/info/6b32bcb4a1c613142a3bbbd8?utm_campaign=1063&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 28 |
 | **[1898 & Co.](https://1898andco.burnsmcd.com)** | **[Business Consulting Intern - 1898 & Co. (Kansas City)](https://jobright.ai/jobs/info/6aa48b20c1928370a285e5e1?utm_campaign=1063&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 28 |
 | **[S&P Global](https://www.spglobal.com)** | **[2027 Summer Intern - Consulting (IMPACT) - Houston](https://jobright.ai/jobs/info/6b32e468241a73c892d4dc8b?utm_campaign=1063&utm_source=git)** | Houston, TX, United States | On Site | Dec 28 |
-| **[Health Care Service Corporation](https://www.hcsc.com)** | **[Early Careers - Process Consultant Senior Intern](https://jobright.ai/jobs/info/6ad77ea3950ef68d51840869?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 28 |
-| ↳ | **[Early Careers - Process Consultant Intern](https://jobright.ai/jobs/info/6ad94d8be4b94611ab8550f5?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 28 |
+| **[Health Care Service Corporation](https://www.hcsc.com)** | **[Early Careers - Process Consultant Intern](https://jobright.ai/jobs/info/6ad94d8be4b94611ab8550f5?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 28 |
+| ↳ | **[Early Careers - Process Consultant Senior Intern](https://jobright.ai/jobs/info/6ad77ea3950ef68d51840869?utm_campaign=1063&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 28 |
 | **[1898 & Co.](https://1898andco.burnsmcd.com)** | **[Technology Consulting Intern - 1898 & Co. (Wallingford)](https://jobright.ai/jobs/info/6aa4cf6982e82a31997bacfc?utm_campaign=1063&utm_source=git)** | Wallingford, CT, United States | On Site | Dec 28 |
 | **[Burns & McDonnell](http://www.burnsmcd.com)** | **[Business Consulting Intern - 1898 & Co. (Kansas City)](https://jobright.ai/jobs/info/6aa43da4c1928370a285d33c?utm_campaign=1063&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 28 |
 | **[S&P Global](https://www.spglobal.com)** | **[2027 Summer Intern - Consulting (IMPACT) - Houston](https://jobright.ai/jobs/info/6b32ee0f253dbcd7bb02c521?utm_campaign=1063&utm_source=git)** | Houston, TX, United States | On Site | Dec 27 |
