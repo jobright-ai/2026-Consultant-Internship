@@ -57,8 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Procter & Gamble](https://us.pg.com)** | **[Analytics & Insights Internship](https://jobright.ai/jobs/info/6ab10f3232552369083e0478?utm_campaign=1063&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
+| **[Procter & Gamble](https://us.pg.com)** | **[Analytics & Insights Internship](https://jobright.ai/jobs/info/6a9e94bb2c964816f65ed8e4?utm_campaign=1063&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
 | ↳ | **[Analytics & Insights Internship](https://jobright.ai/jobs/info/6a9eb51568f82b403673b394?utm_campaign=1063&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
+| ↳ | **[Analytics & Insights Internship](https://jobright.ai/jobs/info/6ab10f3232552369083e0478?utm_campaign=1063&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
 | **[ECG Management Consultants](http://www.ecgmc.com)** | **[Healthcare Consulting Internship, Advanced-Degree Students, Class of 2028](https://jobright.ai/jobs/info/6b353cea54de026ba79faa34?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 30 |
 | **[Dematic](http://www.dematic.com/en)** | **[Service Solution Consulting Intern](https://jobright.ai/jobs/info/6b1a80edc431073053250572?utm_campaign=1063&utm_source=git)** | Grand Rapids, MI, United States | Hybrid | Dec 30 |
 | **[Arup](http://www.arup.com)** | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf4427f9ead6668e9d418?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 30 |
@@ -82,7 +83,6 @@ For a complete list, click the following sortable link below:
 | **[S&P Global](https://www.spglobal.com)** | **[2027 Summer Intern - Consulting (IMPACT) - Houston](https://jobright.ai/jobs/info/6b32ee0f253dbcd7bb02c521?utm_campaign=1063&utm_source=git)** | Houston, TX, United States | On Site | Dec 27 |
 | **[Burns & McDonnell](http://www.burnsmcd.com)** | **[Technology Consulting Intern - 1898 & Co. (Kansas City)](https://jobright.ai/jobs/info/6ac1060cd9621c5b283989c6?utm_campaign=1063&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 27 |
 | **[ByteDance](http://bytedance.com)** | **[Mobility Operation Analyst Project Intern (HROP) - 2027 Start](https://jobright.ai/jobs/info/6b0569e6707ad7f3505385d7?utm_campaign=1063&utm_source=git)** | Seattle, WA, United States | On Site | Dec 27 |
-| **[Wilshire](http://wilshire.com/)** | **[Internship: Client Solutions (Summer 2027)](https://jobright.ai/jobs/info/6b13476c8871bada0e2815b8?utm_campaign=1063&utm_source=git)** | Santa Monica, CA, United States | Hybrid | Dec 26 |
 | **[Klick](https://www.klick.com)** | **[Consulting Analyst, Summer 2027](https://jobright.ai/jobs/info/6b11e38a59467c9f3c09750b?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 25 |
 | **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Abandoned and Unclaimed Property Consulting](https://jobright.ai/jobs/info/6b11ca261ea92104b5f85a92?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 25 |
 | **[Applied Technical Services, LLC](http://www.atslab.com)** | **[Co-op - Consulting Technician (58738)](https://jobright.ai/jobs/info/6b2ea01a253dbcd7bb021bf6?utm_campaign=1063&utm_source=git)** | Marietta, GA, United States | On Site | Dec 25 |
