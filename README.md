@@ -57,8 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Procter & Gamble](https://us.pg.com)** | **[Analytics & Insights Internship](https://jobright.ai/jobs/info/6a9eb51568f82b403673b394?utm_campaign=1063&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
-| ↳ | **[Analytics & Insights Internship](https://jobright.ai/jobs/info/6ab10f3232552369083e0478?utm_campaign=1063&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
+| **[Procter & Gamble](https://us.pg.com)** | **[Analytics & Insights Internship](https://jobright.ai/jobs/info/6ab10f3232552369083e0478?utm_campaign=1063&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
+| ↳ | **[Analytics & Insights Internship](https://jobright.ai/jobs/info/6a9eb51568f82b403673b394?utm_campaign=1063&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
 | **[ECG Management Consultants](http://www.ecgmc.com)** | **[Healthcare Consulting Internship, Advanced-Degree Students, Class of 2028](https://jobright.ai/jobs/info/6b353cea54de026ba79faa34?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 30 |
 | **[Dematic](http://www.dematic.com/en)** | **[Service Solution Consulting Intern](https://jobright.ai/jobs/info/6b1a80edc431073053250572?utm_campaign=1063&utm_source=git)** | Grand Rapids, MI, United States | Hybrid | Dec 30 |
 | **[Arup](http://www.arup.com)** | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf4427f9ead6668e9d418?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 30 |
