@@ -57,14 +57,16 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Kaiser Permanente](https://healthy.kaiserpermanente.org)** | **[Consulting Bachelor's Intern](https://jobright.ai/jobs/info/6af66769323c531f31e329ba?utm_campaign=1063&utm_source=git)** | Pasadena, California, United States | Hybrid | Dec 31 |
+| ↳ | **[Consulting Master's Intern](https://jobright.ai/jobs/info/6af6676a80054650a5e7ebb8?utm_campaign=1063&utm_source=git)** | Pasadena, California, United States | Hybrid | Dec 31 |
+| ↳ | **[Consulting Master's Intern](https://jobright.ai/jobs/info/6afcea0994232f5ac42d330a?utm_campaign=1063&utm_source=git)** | Pleasanton, CA, United States | Hybrid | Dec 31 |
 | **[Amazon](https://amazon.com)** | **[Associate Delivery Consultant Intern, AWS Professional Services](https://jobright.ai/jobs/info/6ada6dbe4c3adc437ceccaff?utm_campaign=1063&utm_source=git)** | Arlington, VA, United States | On Site | Dec 31 |
-| **[Procter & Gamble](https://us.pg.com)** | **[Analytics & Insights Internship](https://jobright.ai/jobs/info/6a9e94bb2c964816f65ed8e4?utm_campaign=1063&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
-| ↳ | **[Analytics & Insights Internship](https://jobright.ai/jobs/info/6ab10f3232552369083e0478?utm_campaign=1063&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
+| **[Procter & Gamble](https://us.pg.com)** | **[Analytics & Insights Internship](https://jobright.ai/jobs/info/6ab10f3232552369083e0478?utm_campaign=1063&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
 | ↳ | **[Analytics & Insights Internship](https://jobright.ai/jobs/info/6a9eb51568f82b403673b394?utm_campaign=1063&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
 | **[ECG Management Consultants](http://www.ecgmc.com)** | **[Healthcare Consulting Internship, Advanced-Degree Students, Class of 2028](https://jobright.ai/jobs/info/6b353cea54de026ba79faa34?utm_campaign=1063&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 30 |
 | **[Dematic](http://www.dematic.com/en)** | **[Service Solution Consulting Intern](https://jobright.ai/jobs/info/6b1a80edc431073053250572?utm_campaign=1063&utm_source=git)** | Grand Rapids, MI, United States | Hybrid | Dec 30 |
-| **[Arup](http://www.arup.com)** | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf44f7d1820d918c25646?utm_campaign=1063&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 30 |
-| ↳ | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf4427f9ead6668e9d418?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 30 |
+| **[Arup](http://www.arup.com)** | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf4427f9ead6668e9d418?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 30 |
+| ↳ | **[Lighting Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6afaf44f7d1820d918c25646?utm_campaign=1063&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 30 |
 | ↳ | **[Acoustics/Audio Visual Consulting Intern (Summer 2027)](https://jobright.ai/jobs/info/6b32a7c6a1c613142a3bb458?utm_campaign=1063&utm_source=git)** | New York, NY, United States | On Site | Dec 30 |
 | **[Nota Consulting LLC](https://www.notaconsulting.com)** | **[Intern](https://jobright.ai/jobs/info/6b344c54cf95b79b8de661ea?utm_campaign=1063&utm_source=git)** | Alexandria, VA, United States | On Site | Dec 29 |
 | **[Cboe Global Markets](http://www.cboe.com)** | **[Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op/Internship), Toronto](https://jobright.ai/jobs/info/6b17069ecdbb1ec8fa4aac4e?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 29 |
@@ -88,6 +90,4 @@ For a complete list, click the following sortable link below:
 | **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Abandoned and Unclaimed Property Consulting](https://jobright.ai/jobs/info/6b11ca261ea92104b5f85a92?utm_campaign=1063&utm_source=git)** | Boston, MA, United States | On Site | Dec 25 |
 | **[Applied Technical Services, LLC](http://www.atslab.com)** | **[Co-op - Consulting Technician (58738)](https://jobright.ai/jobs/info/6b2ea01a253dbcd7bb021bf6?utm_campaign=1063&utm_source=git)** | Marietta, GA, United States | On Site | Dec 25 |
 | **[Celestica](https://www.celestica.com)** | **[Student Intern, Analytics Centre of Excellence](https://jobright.ai/jobs/info/6b20c952999440b862fdd946?utm_campaign=1063&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 25 |
-| **[The MJ Companies](https://themjcos.com)** | **[Pharmacy Consultant Internship](https://jobright.ai/jobs/info/6af5e816a4a5218a07e8130e?utm_campaign=1063&utm_source=git)** | Carmel, IN, United States | On Site | Dec 25 |
-| **[Kendall Electric](https://www.kendallelectric.com)** | **[Lighting Consultant Intern](https://jobright.ai/jobs/info/6af4be06cd7be4db20d88253?utm_campaign=1063&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
